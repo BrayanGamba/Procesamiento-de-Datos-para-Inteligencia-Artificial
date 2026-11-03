@@ -1,0 +1,18 @@
+variable,descripcion,tipo_original,tipo_final,unidad_formato,rango_o_categorias,nulos_originales,tratamiento
+Unnamed: 0,Índice residual del archivo original,int64,(eliminada),—,0 a 514,0,Se elimina: no aporta información
+name,Nombre deportivo del jugador (identificador único),str,string,Texto,515 valores únicos,0,Sin cambios; se usa como identificador
+full_name,Nombre completo del jugador,str,string,Texto,229 con dato,286,"Si falta, se completa con `name`"
+age,Edad del jugador al momento de captura,int64,int64,Años,17 a 39,0,Sin cambios
+height,Estatura,float64,float64,Metros (m),"1,68 a 2,00",0,Sin cambios
+nationality,Nacionalidad(es) del jugador,str,nationality_main / nationality_second,Texto,147 combinaciones,0,Se separa en nacionalidad principal y segunda nacionalidad
+place_of_birth,Ciudad de nacimiento,str,string,Texto,357 ciudades,5,Nulos → 'Desconocido'
+price,Valor de mercado actual,float64,float64,Millones de euros (supuesto),"0,025 a 120",5,Nulos se dejan vacíos y se excluyen de los cálculos de valor
+max_price,Valor de mercado máximo histórico,float64,float64,Millones de euros (supuesto),"0,1 a 150",5,Igual que `price`
+position,Grupo y posición de juego,str,position_detail (+ tabla `posiciones`),Texto,13 posiciones / 4 grupos,0,Se estandariza texto y se separa grupo y detalle
+shirt_nr,Número de camiseta,int64,int64,Número,1 a 49,0,Sin cambios (se repite entre clubes; no es identificador)
+foot,Pie hábil,str,category,right / left / both,3 categorías,9,Nulos → 'desconocido'
+club,Equipo actual (incluye filiales y juveniles),str,category (+ tabla `clubes`),Texto,28 equipos,0,Se crea tabla `clubes` con club base y nivel del equipo
+contract_expires,Fecha de vencimiento del contrato,str,datetime64,AAAA-MM-DD,2023-06-30 a 2028-06-30,34,Se convierte a fecha; los nulos se conservan (no se imputan)
+joined_club,Fecha de ingreso al club,str,datetime64,AAAA-MM-DD,2009-07-01 a 2023-01-31,0,Se convierte a fecha
+player_agent,Agente / agencia del jugador,str,string,Texto,185 agentes,27,Nulos → 'Sin dato'
+outfitter,Marca deportiva que viste al jugador,str,category,Texto,9 marcas,322,"Nulos → 'Sin dato' (62,5 % sin información)"

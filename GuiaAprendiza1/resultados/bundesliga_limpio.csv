@@ -1,0 +1,516 @@
+name,full_name,age,height,place_of_birth,price,max_price,shirt_nr,foot,club,contract_expires,joined_club,player_agent,outfitter,nationality_main,nationality_second,position_detail,tenure_years,months_to_expiry,price_ratio,is_foreign
+Manuel Neuer,Manuel Peter Neuer,37,1.93,Gelsenkirchen,7.0,45.0,1,right,Bayern Munich,2024-06-30,2011-07-01,PRO Profil GmbH,adidas,Germany,,Goalkeeper,11.59,17.0,0.156,False
+Yann Sommer,Yann Sommer,34,1.83,Morges,5.0,13.0,27,right,Bayern Munich,2025-06-30,2023-01-19,Relatives,Puma,Switzerland,,Goalkeeper,0.03,28.9,0.385,True
+Sven Ulreich,Sven Ulreich,34,1.92,Schorndorf,0.9,6.0,26,right,Bayern Munich,2024-06-30,2021-07-01,BMS Sportconsulting ...,adidas,Germany,,Goalkeeper,1.59,17.0,0.15,False
+Johannes Schenk,Johannes Schenk,20,1.91,Schweinfurt,0.3,0.3,35,desconocido,Bayern Munich,2024-06-30,2022-07-01,11WINS,Sin dato,Germany,,Goalkeeper,0.59,17.0,1.0,False
+Matthijs de Ligt,Matthijs de Ligt,23,1.89,Leiderdorp,75.0,75.0,4,right,Bayern Munich,2027-06-30,2022-07-19,Rafaela Pimenta,adidas,Netherlands,,Centre-Back,0.54,52.9,1.0,True
+Dayot Upamecano,Dayotchanculle Oswald Upamecano,24,1.86,Évreux,60.0,60.0,2,right,Bayern Munich,2026-06-30,2021-07-05,Unique Sports Group,Nike,France,Guinea-Bissau,Centre-Back,1.57,40.9,1.0,True
+Lucas Hernández,Lucas François Bernard Hernández Pi,27,1.84,Marseille,50.0,70.0,21,left,Bayern Munich,2024-06-30,2019-07-01,Manuel García ...,Nike,France,Spain,Centre-Back,3.59,17.0,0.714,True
+Alphonso Davies,Alphonso Boyle Davies,22,1.85,Buduburam,70.0,80.0,19,left,Bayern Munich,2025-06-30,2019-01-01,ATG Sports,Sin dato,Canada,Liberia,Left-Back,4.08,28.9,0.875,True
+Daley Blind,Daley Blind,33,1.8,Amsterdam,6.0,25.0,23,left,Bayern Munich,2023-06-30,2023-01-05,SEG,adidas,Netherlands,,Left-Back,0.07,4.9,0.24,True
+João Cancelo,João Pedro Cavaco Cancelo,28,1.82,Barreiro,60.0,70.0,22,right,Bayern Munich,2023-06-30,2023-01-31,Gestifute,Nike,Portugal,,Right-Back,0.0,4.9,0.857,True
+Benjamin Pavard,Benjamin Pavard,27,1.86,Maubeuge,35.0,45.0,5,right,Bayern Munich,2024-06-30,2019-07-01,Carmenta,adidas,France,,Right-Back,3.59,17.0,0.778,True
+Noussair Mazraoui,نصير مزراوي,25,1.83,Leiderdorp,28.0,28.0,40,right,Bayern Munich,2026-06-30,2022-07-01,Rafaela Pimenta,adidas,Morocco,Netherlands,Right-Back,0.59,40.9,1.0,True
+Josip Stanisic,Josip Stanišić,23,1.87,München,12.0,12.0,44,both,Bayern Munich,2026-06-30,2021-08-01,BALLWERK Sports GmbH,adidas,Croatia,Germany,Right-Back,1.5,40.9,1.0,False
+Bouna Sarr,Bouna Sarr,31,1.77,Lyon,2.5,9.0,20,right,Bayern Munich,2024-06-30,2020-10-05,Wasserman,Sin dato,Senegal,France,Right-Back,2.32,17.0,0.278,True
+Joshua Kimmich,Joshua Walter Kimmich,28,1.77,Rottweil,80.0,90.0,6,right,Bayern Munich,2025-06-30,2015-07-02,Sin dato,Sin dato,Germany,,Defensive Midfield,7.58,28.9,0.889,False
+Leon Goretzka,Leon Christoph Goretzka,28,1.89,Bochum,65.0,70.0,8,right,Bayern Munich,2026-06-30,2018-07-01,Neubauer 13 GmbH,Sin dato,Germany,,Central Midfield,4.59,40.9,0.929,False
+Ryan Gravenberch,Ryan Jiro Gravenberch,20,1.9,Amsterdam,30.0,35.0,38,right,Bayern Munich,2027-06-30,2022-07-01,Team Raiola,adidas,Netherlands,Suriname,Central Midfield,0.59,52.9,0.857,True
+Jamal Musiala,Jamal Musiala,20,1.84,Stuttgart,110.0,110.0,42,right,Bayern Munich,2026-06-30,2020-07-01,11WINS,Sin dato,Germany,England,Attacking Midfield,2.58,40.9,1.0,False
+Paul Wanner,Paul Wanner,17,1.85,Dornbirn,3.0,3.0,14,left,Bayern Munich,2027-06-30,2022-01-31,Agent is known - Player under 18,adidas,Germany,Austria,Attacking Midfield,1.0,52.9,1.0,False
+Arijon Ibrahimovic,Arijon Ibrahimović / Arijon Ibrahimi,17,1.76,Nürnberg,1.0,1.0,46,right,Bayern Munich,2025-06-30,2023-01-17,Agent is known - Player under 18,Sin dato,Germany,Kosovo,Attacking Midfield,0.04,28.9,1.0,False
+Kingsley Coman,Kingsley Junior Coman,26,1.81,Paris,65.0,65.0,11,right,Bayern Munich,2027-06-30,2017-07-01,CAA Base Ltd,Nike,France,Guadeloupe,Left Winger,5.59,52.9,1.0,True
+Sadio Mané,Sadio Mané,31,1.74,Bambaly,45.0,150.0,17,right,Bayern Munich,2025-06-30,2022-07-01,ROOF,New Balance,Senegal,,Left Winger,0.59,28.9,0.3,True
+Leroy Sané,Leroy Aziz Sané,27,1.83,Essen,70.0,100.0,10,left,Bayern Munich,2025-06-30,2020-07-15,LIAN Sports Group,Nike,Germany,France,Right Winger,2.55,28.9,0.7,False
+Serge Gnabry,Serge David Gnabry,27,1.76,Stuttgart,55.0,90.0,7,right,Bayern Munich,2026-06-30,2017-07-01,ROOF,adidas,Germany,Cote d'Ivoire,Right Winger,5.59,40.9,0.611,False
+Thomas Müller,Thomas Müller,33,1.85,Weilheim in Oberbayern,18.0,75.0,25,right,Bayern Munich,2024-06-30,2009-07-01,Kögl & Partner GmbH,adidas,Germany,,Second Striker,13.59,17.0,0.24,False
+Mathys Tel,Mathys Tel,18,1.83,Sarcelles,20.0,20.0,39,right,Bayern Munich,2025-06-30,2022-07-26,Sin dato,Sin dato,France,Guadeloupe,Centre-Forward,0.52,28.9,1.0,True
+Eric Maxim Choupo-Moting,Eric Maxim Choupo-Moting,34,1.91,Hamburg,6.0,10.0,13,right,Bayern Munich,2024-06-30,2020-10-05,ROGON,Puma,Cameroon,Germany,Centre-Forward,2.32,17.0,0.6,False
+Gregor Kobel,Gregor Kobel,25,1.94,Zürich,35.0,35.0,1,right,Bor. Dortmund,2026-06-30,2021-07-01,SBE Management AG,Sin dato,Switzerland,,Goalkeeper,1.59,40.9,1.0,True
+Marcel Lotka,Marcel Laurenz Lotka,21,1.9,Duisburg,1.3,1.3,35,right,Bor. Dortmund,2025-06-30,2022-07-01,SEG,Sin dato,Germany,Poland,Goalkeeper,0.59,28.9,1.0,False
+Alexander Meyer,Alexander Niklas Meyer-Schade,32,1.95,Bad Oldesloe,1.0,1.0,33,right,Bor. Dortmund,2024-06-30,2022-07-01,AKA Global GmbH,Sin dato,Germany,,Goalkeeper,0.59,17.0,1.0,False
+Luca Unbehaun,Luca Unbehaun,22,1.85,Bochum,1.0,1.5,38,right,Bor. Dortmund,2023-06-30,2019-07-01,SWSports,Sin dato,Germany,,Goalkeeper,3.59,4.9,0.667,False
+Nico Schlotterbeck,Nico Cedric Schlotterbeck,23,1.91,Waiblingen,40.0,40.0,4,left,Bor. Dortmund,2027-06-30,2022-07-01,Robert Schneider,Sin dato,Germany,,Centre-Back,0.59,52.9,1.0,False
+Niklas Süle,Niklas Süle,27,1.95,Frankfurt am Main,35.0,60.0,25,right,Bor. Dortmund,2026-06-30,2022-07-01,Sports360 GmbH,Nike,Germany,,Centre-Back,0.59,40.9,0.583,False
+Mats Hummels,Mats Julian Hummels,34,1.91,Bergisch Gladbach,6.5,60.0,15,right,Bor. Dortmund,2023-06-30,2019-07-01,HMH Sportmanagement,adidas,Germany,,Centre-Back,3.59,4.9,0.108,False
+Soumaïla Coulibaly,Soumaïla Coulibaly,19,1.9,Montfermeil,1.0,1.0,44,left,Bor. Dortmund,2026-06-30,2021-07-01,Epic Sports,Puma,France,Mali,Centre-Back,1.59,40.9,1.0,True
+Antonios Papadopoulos,Αντώνης Παπαδόπουλος,23,1.86,Stuttgart,0.6,0.6,18,right,B. Dortmund II,2024-06-30,2021-07-01,CAA Stellar,Sin dato,Germany,Greece,Centre-Back,1.59,17.0,1.0,False
+Raphaël Guerreiro,Raphaël Adelino José Guerreiro,29,1.7,Le Blanc-Mesnil,20.0,40.0,13,left,Bor. Dortmund,2023-06-30,2016-07-01,Wasserman,adidas,Portugal,France,Left-Back,6.58,4.9,0.5,True
+Tom Rothe,Tom Alexander Rothe,18,1.93,Rendsburg,3.5,3.5,36,left,Bor. Dortmund,2024-06-30,2022-07-01,Wasserman,Sin dato,Germany,,Left-Back,0.59,17.0,1.0,False
+Nico Schulz,Nico Schulz,30,1.8,Berlin,2.0,25.0,14,left,Bor. Dortmund,2024-06-30,2019-07-01,ROGON,Sin dato,Germany,,Left-Back,3.59,17.0,0.08,False
+Julian Ryerson,Julian Ryerson,25,1.83,Lyngdal,10.0,10.0,26,right,Bor. Dortmund,2026-06-30,2023-01-17,CAA Base Ltd,Sin dato,Norway,,Right-Back,0.04,40.9,1.0,True
+Marius Wolf,Marius Wolf,27,1.87,Coburg,9.0,10.0,17,right,Bor. Dortmund,2024-06-30,2018-07-02,ROGON,Sin dato,Germany,,Right-Back,4.58,17.0,0.9,False
+Thomas Meunier,Thomas Meunier,31,1.91,Sainte-Ode,6.5,35.0,24,right,Bor. Dortmund,2024-06-30,2020-07-01,Thomas Meunier,adidas,Belgium,,Right-Back,2.58,17.0,0.186,True
+Mateu Morey Bauzà,Mateu Jaume Morey Bauzà,23,1.73,Palma de Mallorca,1.5,7.0,2,right,Bor. Dortmund,2024-06-30,2019-07-01,Sin dato,Sin dato,Spain,,Right-Back,3.59,17.0,0.214,True
+Felix Passlack,Felix Passlack,24,1.7,Bottrop,1.5,3.0,30,right,Bor. Dortmund,2023-06-30,2016-01-04,Teamgeist ...,Nike,Germany,,Right-Back,7.07,4.9,0.5,False
+Salih Özcan,Salih Özcan,25,1.83,Köln,17.0,17.0,6,right,Bor. Dortmund,2026-06-30,2022-07-01,Dirk Hebel,Sin dato,Turkey,Germany,Defensive Midfield,0.59,40.9,1.0,False
+Emre Can,Emre Can,29,1.86,Frankfurt am Main,14.0,40.0,23,right,Bor. Dortmund,2024-06-30,2020-07-01,ISM Int. Soccer ...,Sin dato,Germany,Turkey,Defensive Midfield,2.58,17.0,0.35,False
+Abdoulaye Kamara,Abdoulaye Kamara,18,1.83,Conakry,1.0,1.0,32,right,B. Dortmund II,2024-06-30,2021-07-20,Sin dato,Sin dato,France,Guinea,Defensive Midfield,1.53,17.0,1.0,True
+Jude Bellingham,Jude Victor William Bellingham,19,1.86,Stourbridge,120.0,120.0,22,right,Bor. Dortmund,2025-06-30,2020-07-23,Sin dato,adidas,England,,Central Midfield,2.52,28.9,1.0,True
+Mahmoud Dahoud,Mahmoud Dahoud,27,1.78,Amûdê‎,12.0,18.0,8,right,Bor. Dortmund,2023-06-30,2017-07-01,Lorimanagement,Puma,Germany,Syria,Central Midfield,5.59,4.9,0.667,False
+Julian Brandt,Julian Brandt,27,1.85,Bremen,40.0,50.0,19,right,Bor. Dortmund,2026-06-30,2019-07-01,Relatives,Nike,Germany,,Attacking Midfield,3.59,40.9,0.8,False
+Giovanni Reyna,Giovanni Alejandro Reyna,20,1.85,Durham,28.0,42.0,7,right,Bor. Dortmund,2025-06-30,2020-01-12,Wasserman,adidas,United States,Portugal,Attacking Midfield,3.05,28.9,0.667,True
+Marco Reus,Marco Reus,33,1.8,Dortmund,9.0,50.0,11,right,Bor. Dortmund,2024-06-30,2012-07-01,Dirk Hebel,Puma,Germany,,Attacking Midfield,10.58,17.0,0.18,False
+Göktan Gürpüz,Göktan Gürpüz,20,1.76,Duisburg,0.3,0.3,42,right,B. Dortmund II,2025-06-30,2022-07-01,SBE Management AG,Sin dato,Turkey,Germany,Attacking Midfield,0.59,28.9,1.0,False
+Karim Adeyemi,Karim-David Adeyemi,21,1.8,München,35.0,35.0,27,left,Bor. Dortmund,2027-06-30,2022-07-01,Kick&Run,Nike,Germany,Nigeria,Left Winger,0.59,52.9,1.0,False
+Jamie Bynoe-Gittens,Jamie Jermaine Bynoe-Gittens,18,1.77,London,14.0,14.0,43,right,Bor. Dortmund,2025-06-30,2022-07-01,Elite Project Group ...,Sin dato,England,Barbados,Left Winger,0.59,28.9,1.0,True
+Donyell Malen,Donyell Malen,24,1.78,Wieringen,16.0,30.0,21,right,Bor. Dortmund,2026-06-30,2021-07-27,Rafaela Pimenta,Nike,Netherlands,Suriname,Right Winger,1.51,40.9,0.533,True
+Julien Duranville,Julien Duranville,17,1.7,Uccle,5.0,5.0,16,right,Bor. Dortmund,,2023-01-27,Agent is known - Player under 18,Sin dato,Belgium,,Right Winger,0.01,,1.0,True
+Sébastien Haller,Sébastien Romain Teddy Haller,28,1.91,Ris-Orangis,30.0,45.0,9,right,Bor. Dortmund,2026-06-30,2022-07-06,management 360,Puma,Cote d'Ivoire,France,Centre-Forward,0.57,40.9,0.667,True
+Youssoufa Moukoko,Youssoufa Moukoko,18,1.79,Yaoundé,30.0,30.0,18,left,Bor. Dortmund,2026-06-30,2020-07-29,Wasserman,Nike,Germany,Cameroon,Centre-Forward,2.51,40.9,1.0,False
+Anthony Modeste,Anthony Mbu Agogo Modeste,35,1.88,Cannes,1.0,20.0,20,right,Bor. Dortmund,2023-06-30,2022-08-08,Wasserman,Sin dato,France,Martinique,Centre-Forward,0.48,4.9,0.05,True
+Péter Gulácsi,Péter Gulácsi,33,1.9,Budapest,6.0,13.0,1,right,RB Leipzig,2025-06-30,2015-07-01,HCM Sports ...,Sin dato,Hungary,,Goalkeeper,7.59,28.9,0.462,True
+Janis Blaswich,Janis Jonathan Blaswich,32,1.93,Willich,2.0,2.0,21,right,RB Leipzig,2025-06-30,2022-07-01,PRO Profil GmbH,adidas,Germany,,Goalkeeper,0.59,28.9,1.0,False
+Örjan Nyland,Ørjan Håskjold Nyland,32,1.92,Volda,0.6,3.0,13,right,RB Leipzig,2023-06-30,2022-10-09,Solbakken / Player ...,Sin dato,Norway,,Goalkeeper,0.31,4.9,0.2,True
+Jonas Nickisch,Jonas Nickisch,18,1.9,Dresden,0.2,0.2,1,both,RB Leipzig U19,2023-06-30,2021-07-01,neblung ...,Sin dato,Germany,,Goalkeeper,1.59,4.9,1.0,False
+Timo Schlieck,Timo Schlieck,17,1.95,Oelde,0.2,0.2,1,right,RB Leipzig U17,2025-06-30,2021-07-01,Sin dato,Sin dato,Germany,,Goalkeeper,1.59,28.9,1.0,False
+Oskar Preil,Oskar Preil,19,1.87,Desconocido,,,29,right,RB Leipzig,2023-06-30,2022-07-01,SOCCERNATION GROUP,Sin dato,Germany,,Goalkeeper,0.59,4.9,,False
+Josko Gvardiol,Joško Gvardiol,21,1.85,Zagreb,75.0,75.0,32,left,RB Leipzig,2027-06-30,2021-07-01,Marjan Sisic,Sin dato,Croatia,,Centre-Back,1.59,52.9,1.0,True
+Mohamed Simakan,Mohamed Simakan,23,1.87,Marseille,28.0,28.0,2,right,RB Leipzig,2027-06-30,2021-07-01,BS Group - BS Law,Puma,France,Guinea,Centre-Back,1.59,52.9,1.0,True
+Abdou Diallo,Abdou-Lakhad Diallo,27,1.87,Tours,15.0,35.0,37,left,RB Leipzig,2023-06-30,2022-09-01,Classico,Puma,Senegal,France,Centre-Back,0.42,4.9,0.429,True
+Willi Orbán,Vilmos Tamás Orbán,30,1.86,Kaiserslautern,10.0,20.0,4,right,RB Leipzig,2025-06-30,2015-07-01,ROGON,Nike,Hungary,Germany,Centre-Back,7.59,28.9,0.5,False
+David Raum,David Raum,25,1.8,Nürnberg,20.0,26.0,22,left,RB Leipzig,2027-06-30,2022-07-31,ROOF,Sin dato,Germany,,Left-Back,0.5,52.9,0.769,False
+Marcel Halstenberg,Marcel Halstenberg,31,1.88,Laatzen,4.0,22.0,23,left,RB Leipzig,2024-06-30,2015-08-31,TrueSports GmbH,Sin dato,Germany,,Left-Back,7.42,17.0,0.182,False
+Sanoussy Ba,Sanoussy Ba,19,1.84,Hof,0.5,0.5,25,both,RB Leipzig,2025-06-30,2022-07-01,Sports360 GmbH,Sin dato,Germany,Senegal,Left-Back,0.59,28.9,1.0,False
+Benjamin Henrichs,Benjamin Henrichs,26,1.85,Bocholt,15.0,20.0,39,right,RB Leipzig,2025-06-30,2021-07-01,CN Sports,Sin dato,Germany,Ghana,Right-Back,1.59,28.9,0.75,False
+Lukas Klostermann,Lukas Manuel Klostermann,26,1.89,Gevelsberg,12.0,38.0,16,right,RB Leipzig,2024-06-30,2014-08-22,EMG Mundial,Sin dato,Germany,,Right-Back,8.44,17.0,0.316,False
+Konrad Laimer,Konrad Laimer,25,1.8,Salzburg,28.0,30.0,27,right,RB Leipzig,2023-06-30,2017-07-01,ROOF,Sin dato,Austria,,Central Midfield,5.59,4.9,0.933,True
+Xaver Schlager,Xaver Schlager,25,1.74,Linz,22.0,27.0,24,left,RB Leipzig,2026-06-30,2022-07-01,ROOF,Puma,Austria,,Central Midfield,0.59,40.9,0.815,True
+Amadou Haidara,Amadou Haidara,25,1.75,Bamako,17.0,24.0,8,right,RB Leipzig,2025-06-30,2019-01-01,ROOF,Sin dato,Mali,,Central Midfield,4.08,28.9,0.708,True
+Kevin Kampl,Kevin Kampl,32,1.78,Solingen,5.0,22.0,44,right,RB Leipzig,2024-06-30,2017-08-31,MR Sport Management ...,adidas,Slovenia,,Central Midfield,5.42,17.0,0.227,True
+Dani Olmo,Daniel Olmo Carvajal,25,1.79,Terrassa,40.0,50.0,7,right,RB Leipzig,2024-06-30,2020-01-25,Niagara Sports ...,Sin dato,Spain,,Attacking Midfield,3.02,17.0,0.8,True
+Dominik Szoboszlai,Dominik Szoboszlai,22,1.87,Székesfehérvár,40.0,40.0,17,right,RB Leipzig,2026-06-30,2021-01-01,EM Sports Consulting,Sin dato,Hungary,,Attacking Midfield,2.08,40.9,1.0,True
+Emil Forsberg,Emil Peter Forsberg,31,1.77,Sundsvall,9.0,28.0,10,right,RB Leipzig,2025-06-30,2015-01-07,HCM Sports ...,Sin dato,Sweden,,Attacking Midfield,8.07,28.9,0.321,True
+Caden Clark,Caden Christopher Clark,19,1.8,"Medina, Minnesota",2.8,3.5,28,right,RB Leipzig,2025-06-30,2021-07-01,YMU Group,Sin dato,United States,,Attacking Midfield,1.59,28.9,0.8,True
+Christopher Nkunku,Christopher Alan Nkunku,25,1.78,Lagny-sur-Marne,80.0,80.0,18,right,RB Leipzig,2026-06-30,2019-07-18,Gol International,adidas,France,DR Congo,Second Striker,3.54,40.9,1.0,True
+Timo Werner,Timo Werner,27,1.8,Stuttgart,25.0,80.0,11,right,RB Leipzig,2026-06-30,2022-08-09,Sports360 GmbH,adidas,Germany,,Centre-Forward,0.48,40.9,0.312,False
+André Silva,André Miguel Valente Silva,27,1.85,Baguim do Monte,20.0,45.0,19,right,RB Leipzig,2026-06-30,2021-07-02,Gestifute,Nike,Portugal,,Centre-Forward,1.58,40.9,0.444,True
+Yussuf Poulsen,Yussuf Yurary Poulsen,28,1.92,Kopenhagen,10.0,35.0,9,right,RB Leipzig,2024-06-30,2013-07-04,PEP Consulting,Sin dato,Denmark,Tanzania,Centre-Forward,9.58,17.0,0.286,True
+Lukas Hradecky,Lukáš Hrádecký,33,1.92,Bratislava,2.5,12.0,1,right,B. Leverkusen,2026-06-30,2018-07-01,Sin dato,Uhlsport,Finland,Slovakia,Goalkeeper,4.59,40.9,0.208,True
+Patrick Pentz,Patrick Pentz,26,1.82,Salzburg,1.5,2.5,28,left,B. Leverkusen,2025-06-30,2023-01-27,World in Motion,Uhlsport,Austria,,Goalkeeper,0.01,28.9,0.6,True
+Andrey Lunev,Лунёв Андрей Евгеньевич,31,1.9,Moskau,1.5,10.5,40,right,B. Leverkusen,2023-06-30,2021-07-10,Sin dato,Nike,Russia,,Goalkeeper,1.56,4.9,0.143,True
+Niklas Lomb,Niklas Lomb,29,1.86,Köln,0.25,0.4,36,right,B. Leverkusen,2024-06-30,2012-07-01,Dirk Hebel,Sin dato,Germany,,Goalkeeper,10.58,17.0,0.625,False
+Edmond Tapsoba,Edmond Fayçal Tapsoba,24,1.94,Ouagadougou,30.0,40.0,12,right,B. Leverkusen,2026-06-30,2020-01-31,D20 Sports,Sin dato,Burkina Faso,,Centre-Back,3.0,40.9,0.75,True
+Piero Hincapié,Piero Martín Hincapié Reyna,21,1.83,Esmeraldas,25.0,25.0,3,left,B. Leverkusen,2027-06-30,2021-08-16,Fútbol División,adidas,Ecuador,,Centre-Back,1.46,52.9,1.0,True
+Jonathan Tah,Jonathan Glao Tah,27,1.95,Hamburg,20.0,40.0,4,right,B. Leverkusen,2025-06-30,2015-07-16,Gol International,adidas,Germany,,Centre-Back,7.55,28.9,0.5,False
+Odilon Kossounou,Odilon Kossounou Kouakou,22,1.91,Abidjan,20.0,23.0,6,right,B. Leverkusen,2026-06-30,2021-07-22,Global Soccer ...,Sin dato,Cote d'Ivoire,,Centre-Back,1.53,40.9,0.87,True
+Mitchel Bakker,Mitchel Bakker,22,1.85,Purmerend,9.0,14.0,5,left,B. Leverkusen,2025-06-30,2021-07-12,Team Raiola,Sin dato,Netherlands,,Left-Back,1.56,28.9,0.643,True
+Daley Sinkgraven,Daley Sinkgraven,27,1.79,Assen,3.0,9.0,22,left,B. Leverkusen,2023-06-30,2019-07-01,V4S,Nike,Netherlands,,Left-Back,3.59,4.9,0.333,True
+Jeremie Frimpong,Jeremie Agyekum Frimpong,22,1.71,Amsterdam,35.0,35.0,30,right,B. Leverkusen,2025-06-30,2021-01-27,Prolific Sports ...,Puma,Netherlands,Ghana,Right-Back,2.01,28.9,1.0,True
+Timothy Fosu-Mensah,Timothy Evans Fosu-Mensah,25,1.85,Amsterdam,3.0,7.0,24,right,B. Leverkusen,2024-06-30,2021-01-13,CAA Base Ltd,Sin dato,Netherlands,Ghana,Right-Back,2.05,17.0,0.429,True
+Robert Andrich,Robert Andrich,28,1.87,Potsdam,11.0,13.0,8,right,B. Leverkusen,2026-06-30,2021-08-16,teamplayer ...,Sin dato,Germany,,Defensive Midfield,1.46,40.9,0.846,False
+Noah Mbamba,Noah Mbamba-Muanda,18,1.87,Elsene,3.0,5.0,18,right,B. Leverkusen,2028-06-30,2023-01-14,Sin dato,Sin dato,Belgium,,Defensive Midfield,0.05,64.9,0.6,True
+Ayman Azhil,Ayman Azhil,22,1.75,Düsseldorf,0.4,0.4,32,desconocido,B. Leverkusen,2023-06-30,2020-07-01,KL Sportsbase,Sin dato,Morocco,Germany,Defensive Midfield,2.58,4.9,1.0,False
+Joshua Eze,Joshua Chima Eze,20,1.83,Leverkusen,0.2,0.2,35,right,B. Leverkusen,2024-06-30,2022-07-01,Kick&Run,Sin dato,Germany,Nigeria,Defensive Midfield,0.59,17.0,1.0,False
+Exequiel Palacios,Exequiel Alejandro Palacios,24,1.77,Famaillá,15.0,25.0,25,right,B. Leverkusen,2025-06-30,2020-01-01,Eleven Talent Group,Sin dato,Argentina,,Central Midfield,3.08,28.9,0.6,True
+Kerem Demirbay,Kerem Demirbay,29,1.83,Herten,9.0,32.0,10,left,B. Leverkusen,2024-06-30,2019-07-01,EMG Mundial,adidas,Germany,Turkey,Central Midfield,3.59,17.0,0.281,False
+Nadiem Amiri,Nadiem Amiri,26,1.8,Ludwigshafen am Rhein,6.0,22.0,11,right,B. Leverkusen,2024-06-30,2019-07-30,Sin dato,Sin dato,Germany,Afghanistan,Central Midfield,3.51,17.0,0.273,False
+Florian Wirtz,Florian Richard Wirtz,20,1.76,Pulheim,85.0,85.0,27,right,B. Leverkusen,2027-06-30,2020-07-01,Relatives,adidas,Germany,,Attacking Midfield,2.58,52.9,1.0,False
+Callum Hudson-Odoi,Callum James Hudson-Odoi,22,1.77,London,17.0,35.0,17,right,B. Leverkusen,2023-06-30,2022-08-30,Relatives,adidas,England,Ghana,Left Winger,0.42,4.9,0.486,True
+Amine Adli,Amine Adli,23,1.74,Béziers,15.0,15.0,21,left,B. Leverkusen,2026-06-30,2021-08-26,Concept Sport Agency,adidas,France,Morocco,Left Winger,1.43,40.9,1.0,True
+Moussa Diaby,Moussa Diaby,23,1.7,Paris,50.0,60.0,19,left,B. Leverkusen,2025-06-30,2019-07-01,AIS SPORT SERVICE,Sin dato,France,Mali,Right Winger,3.59,28.9,0.833,True
+Karim Bellarabi,كريم بلعربي,33,1.84,Berlin,2.5,22.0,38,right,B. Leverkusen,2023-06-30,2011-07-01,KL Sportsbase,Sin dato,Germany,Morocco,Right Winger,11.59,4.9,0.114,False
+Patrik Schick,Patrik Schick,27,1.91,Praha,30.0,50.0,14,left,B. Leverkusen,2027-06-30,2020-09-08,Int. Sport ...,Sin dato,Czech Republic,,Centre-Forward,2.4,52.9,0.6,True
+Adam Hlozek,Adam Hložek,20,1.88,Ivančice,15.0,20.0,23,right,B. Leverkusen,2027-06-30,2022-07-01,Int. Sport ...,Nike,Czech Republic,,Centre-Forward,0.59,52.9,0.75,True
+Sardar Azmoun,سردار آزمون,28,1.86,"Gonbad-e Kavus, Golestan",12.0,25.0,9,both,B. Leverkusen,2027-06-30,2022-01-30,Epic Sports,Nike,Iran,,Centre-Forward,1.0,52.9,0.48,True
+Kevin Trapp,Kevin Christian Trapp,32,1.89,Merzig,8.5,12.0,1,right,E. Frankfurt,2026-06-30,2019-08-07,Sports360 GmbH,adidas,Germany,,Goalkeeper,3.49,40.9,0.708,False
+Diant Ramaj,Diant Ramaj,21,1.89,Stuttgart,0.75,0.75,40,both,E. Frankfurt,2027-06-30,2021-07-01,BMS Sportconsulting ...,Sin dato,Germany,Kosovo,Goalkeeper,1.59,52.9,1.0,False
+Jens Grahl,Jens Grahl,34,1.92,Stuttgart,0.2,0.75,31,right,E. Frankfurt,2026-06-30,2021-07-19,PESM,Sin dato,Germany,,Goalkeeper,1.54,40.9,0.267,False
+Simon Simoni,Simon Simoni,18,1.94,Lezhë,0.2,0.25,41,right,E. Frankfurt,2027-06-30,2023-01-01,Creatio Management,Sin dato,Albania,,Goalkeeper,0.08,52.9,0.8,True
+Evan Ndicka,Obite Evan Ndicka,23,1.92,Paris,32.0,32.0,2,left,E. Frankfurt,2023-06-30,2018-07-05,AMS CONSULTING,Sin dato,France,Cameroon,Centre-Back,4.57,4.9,1.0,True
+Tuta,Tuta,23,1.85,São Paulo,15.0,15.0,35,right,E. Frankfurt,2026-06-30,2019-01-31,Wolfs,Sin dato,Brazil,,Centre-Back,4.0,40.9,1.0,True
+Hrvoje Smolcic,Hrvoje Smolčić,22,1.85,Gospić,5.0,5.0,5,left,E. Frankfurt,2027-06-30,2022-07-01,Niagara Sports ...,Sin dato,Croatia,,Centre-Back,0.59,52.9,1.0,True
+Almamy Touré,Almamy Touré,27,1.83,Bamako,2.5,8.0,18,right,E. Frankfurt,2023-06-30,2019-01-31,Sin dato,Sin dato,Mali,France,Centre-Back,4.0,4.9,0.312,True
+Makoto Hasebe,長谷部 誠,39,1.8,"Fujieda, Shizuoka",0.8,5.0,20,right,E. Frankfurt,2024-06-30,2014-07-01,PRO Profil GmbH,Puma,Japan,,Centre-Back,8.59,17.0,0.16,True
+Philipp Max,Philipp Max,29,1.77,Viersen,6.0,20.0,32,left,E. Frankfurt,2023-06-30,2023-01-31,Sports360 GmbH,Nike,Germany,,Left-Back,0.0,4.9,0.3,False
+Christopher Lenz,Christopher Lenz,28,1.8,Berlin,5.0,5.0,25,left,E. Frankfurt,2024-06-30,2021-07-01,ROOF,Sin dato,Germany,,Left-Back,1.59,17.0,1.0,False
+Jan Schröder,Jan Alex Wilson Schröder,20,1.82,Herrenberg,0.2,0.2,49,left,E. Frankfurt,2023-06-30,2021-08-20,Sin dato,Sin dato,Germany,Spain,Left-Back,1.45,4.9,1.0,False
+Aurélio Buta,Aurélio Gabriel Ulineia Buta,26,1.72,Desconocido,6.0,6.0,24,right,E. Frankfurt,2026-06-30,2022-07-01,Proeleven S.A.,Sin dato,Portugal,Angola,Right-Back,0.59,40.9,1.0,True
+Timothy Chandler,Timothy Chandler,33,1.86,Frankfurt am Main,1.2,5.0,22,right,E. Frankfurt,2025-06-30,2014-07-01,Sports eXcellence ...,adidas,United States,Germany,Right-Back,8.59,28.9,0.24,False
+Kristijan Jakic,Kristijan Jakić,25,1.81,Split,9.0,9.0,6,right,E. Frankfurt,2026-06-30,2022-07-01,Niagara Sports ...,Sin dato,Croatia,,Defensive Midfield,0.59,40.9,1.0,True
+Djibril Sow,Mohameth Djibril Ibrahima Sow,26,1.84,Zürich,22.0,22.0,8,right,E. Frankfurt,2024-06-30,2019-07-01,Signature - ISCM AG,Sin dato,Switzerland,Senegal,Central Midfield,3.59,17.0,1.0,True
+Sebastian Rode,Sebastian Rode,32,1.79,Seeheim-Jugenheim,2.5,10.0,17,right,E. Frankfurt,2024-06-30,2019-07-27,PRO Profil GmbH,Nike,Germany,,Central Midfield,3.52,17.0,0.25,False
+Marcel Wenig,Marcel Wenig,19,1.88,Nürnberg,0.8,0.8,28,right,E. Frankfurt,2025-06-30,2022-07-01,Skylar,adidas,Germany,Greece,Central Midfield,0.59,28.9,1.0,False
+Mehdi Loune,Mehdi Loune,18,1.72,Hanau,0.3,0.3,45,desconocido,E. Frankfurt,2025-06-30,2022-07-01,Selected ...,Puma,Germany,Morocco,Central Midfield,0.59,28.9,1.0,False
+Junior Dina Ebimbe,Éric Junior Dina Ebimbe,22,1.84,Stains,7.5,7.5,26,right,E. Frankfurt,2023-06-30,2022-08-21,Relatives,Sin dato,France,Cameroon,Right Midfield,0.45,4.9,1.0,True
+Daichi Kamada,鎌田 大地,26,1.84,"Iyo, Ehime",30.0,30.0,15,right,E. Frankfurt,2023-06-30,2017-07-01,Roberto Tukada,Nike,Japan,,Attacking Midfield,5.59,4.9,1.0,True
+Jesper Lindström,Jesper Grænge Lindstrøm,23,1.82,Taastrup,28.0,28.0,29,right,E. Frankfurt,2026-06-30,2021-07-11,NSG ApS,adidas,Denmark,,Attacking Midfield,1.56,40.9,1.0,True
+Mario Götze,Mario Götze,30,1.76,Memmingen,13.0,55.0,27,right,E. Frankfurt,2025-06-30,2022-07-01,Sports360 GmbH,Nike,Germany,,Attacking Midfield,0.59,28.9,0.236,False
+Paxten Aaronson,Paxten Reid Aaronson,19,1.75,"Medford, New Jersey",4.5,4.5,30,right,E. Frankfurt,2027-06-30,2023-01-01,Wasserman,Sin dato,United States,,Attacking Midfield,0.08,52.9,1.0,True
+Faride Alidou,Faride Alidou,21,1.86,Hamburg,2.5,2.5,11,right,E. Frankfurt,2026-06-30,2022-07-01,FTC,Sin dato,Germany,Togo,Left Winger,0.59,40.9,1.0,False
+Ansgar Knauff,Ansgar Knauff,21,1.8,Göttingen,10.0,10.0,36,right,E. Frankfurt,2023-06-30,2022-01-20,H.S.P. ...,Under Armour,Germany,Ghana,Right Winger,1.03,4.9,1.0,False
+Randal Kolo Muani,Randal Kolo Muani,24,1.87,Bondy,65.0,65.0,9,right,E. Frankfurt,2027-06-30,2022-07-01,Relatives,adidas,France,DR Congo,Centre-Forward,0.59,52.9,1.0,True
+Rafael Borré,Rafael Santos Borré Maury,27,1.74,Barranquilla,12.0,20.0,19,right,E. Frankfurt,2025-06-30,2021-07-05,Wasserman,Sin dato,Colombia,,Centre-Forward,1.57,28.9,0.6,True
+Lucas Alario,Lucas Nicolás Alario,30,1.85,"Tostado, Santa Fe",4.0,20.0,21,right,E. Frankfurt,2025-06-30,2022-07-01,Pedro Aldave Ortuzar,adidas,Argentina,Italy,Centre-Forward,0.59,28.9,0.2,True
+Nacho Ferri,Ignacio Ferri Julià,18,1.92,Montaverner,,,48,right,E. Frankfurt,2025-06-30,2022-10-05,INVSPORT (Sergio ...,Sin dato,Spain,,Centre-Forward,0.32,28.9,,True
+Jonas Omlin,Jonas Omlin,29,1.9,Sarnen,7.0,8.0,1,right,Bor. M'gladbach,2027-06-30,2023-01-19,Signature - ISCM AG,Puma,Switzerland,,Goalkeeper,0.03,52.9,0.875,True
+Jan Olschowsky,Jan Jakob Olschowsky,21,1.84,Neuss,0.5,0.5,41,right,Bor. M'gladbach,2027-06-30,2020-07-13,B360 Sports,Puma,Germany,,Goalkeeper,2.55,52.9,1.0,False
+Tobias Sippel,Tobias Sippel,35,1.83,Bad Dürkheim,0.4,3.0,21,right,Bor. M'gladbach,2024-06-30,2015-07-01,Dr. Michael Becker,Sin dato,Germany,,Goalkeeper,7.59,17.0,0.133,False
+Nico Elvedi,Nico Elvedi,26,1.89,Zürich,20.0,35.0,30,right,Bor. M'gladbach,2024-06-30,2015-07-01,IFM,Nike,Switzerland,,Centre-Back,7.59,17.0,0.571,True
+Ko Itakura,板倉 滉,26,1.88,"Yokohama, Kanagawa",12.0,12.0,3,right,Bor. M'gladbach,2026-06-30,2022-07-02,CAA Base Ltd,Nike,Japan,,Centre-Back,0.58,40.9,1.0,True
+Marvin Friedrich,Marvin Friedrich,27,1.93,Kassel,5.0,10.0,5,right,Bor. M'gladbach,2026-06-30,2022-01-11,ROOF,adidas,Germany,,Centre-Back,1.05,40.9,0.5,False
+Tony Jantschke,Tony Jantschke,33,1.77,Hoyerswerda,0.8,9.0,24,right,Bor. M'gladbach,2024-06-30,2009-07-01,Fröhlich ...,Sin dato,Germany,,Centre-Back,13.59,17.0,0.089,False
+Mamadou Doucouré,Mamadou Doucouré,24,1.83,Dakar,0.1,0.5,4,left,Bor. M'gladbach,2024-06-30,2016-07-01,Sport Avenir ...,Sin dato,France,Senegal,Centre-Back,6.58,17.0,0.2,True
+Ramy Bensebaini,رامي بن سبعيني,28,1.87,Constantine,20.0,22.0,25,left,Bor. M'gladbach,2023-06-30,2019-08-14,HCM Sports ...,Sin dato,Algeria,,Left-Back,3.47,4.9,0.909,True
+Luca Netz,Luca Netz,19,1.84,Berlin,6.5,6.5,20,left,Bor. M'gladbach,2026-06-30,2021-08-06,11WINS,Sin dato,Germany,,Left-Back,1.49,40.9,1.0,False
+Joe Scally,Joseph Michael Scally,20,1.84,"Lake Grove, New York",12.0,12.0,29,right,Bor. M'gladbach,2027-06-30,2021-01-01,Wasserman,Nike,United States,,Right-Back,2.08,52.9,1.0,True
+Stefan Lainer,Stefan Lainer,30,1.75,Salzburg,3.5,18.0,18,right,Bor. M'gladbach,2024-06-30,2019-07-01,ROOF,Sin dato,Austria,,Right-Back,3.59,17.0,0.194,True
+Simon Walde,Simon Walde,18,1.85,Düsseldorf,,,45,right,Bor. M'gladbach,2026-06-30,2023-01-04,Wasserman,adidas,Germany,,Right-Back,0.07,40.9,,False
+Julian Weigl,Julian Weigl,27,1.86,Bad Aibling,15.0,30.0,8,right,Bor. M'gladbach,2023-06-30,2022-09-01,Sports360 GmbH,Puma,Germany,,Defensive Midfield,0.42,4.9,0.5,False
+Christoph Kramer,Christoph Kramer,32,1.91,Solingen,2.5,14.0,6,right,Bor. M'gladbach,2025-06-30,2016-07-01,ROOF,adidas,Germany,,Defensive Midfield,6.58,28.9,0.179,False
+Manu Koné,Kouadio Manu Koné,21,1.85,Colombes,30.0,30.0,17,right,Bor. M'gladbach,2025-06-30,2021-01-21,Classico,adidas,France,Cote d'Ivoire,Central Midfield,2.03,28.9,1.0,True
+Florian Neuhaus,Florian Christian Neuhaus,26,1.85,Landsberg am Lech,15.0,38.0,32,right,Bor. M'gladbach,2024-06-30,2017-07-01,CN Sports,Sin dato,Germany,,Central Midfield,5.59,17.0,0.395,False
+Oscar Fraulo,Oscar Luigi Fraulo,19,1.8,Odense,2.0,2.0,22,right,Bor. M'gladbach,2026-06-30,2022-07-01,NINE Group,Nike,Denmark,Italy,Central Midfield,0.59,40.9,1.0,True
+Lars Stindl,Lars Edi Stindl,34,1.81,Speyer,2.5,18.0,13,right,Bor. M'gladbach,2023-06-30,2015-07-01,Dirk Hebel,Sin dato,Germany,,Attacking Midfield,7.59,4.9,0.139,False
+Conor Noß,Conor Noß,22,1.81,Düsseldorf,0.7,0.7,34,both,Bor. M'gladbach,2024-06-30,2021-07-01,B360 Sports,adidas,Ireland,Germany,Attacking Midfield,1.59,17.0,1.0,False
+Alassane Plea,Alassane Alexandre Plea,30,1.81,Lille,10.0,38.0,14,right,Bor. M'gladbach,2025-06-30,2018-07-13,SMI SPORTS ...,Sin dato,France,Mali,Left Winger,4.55,28.9,0.263,True
+Hannes Wolf,Hannes Tarn Wolf,24,1.79,Graz,4.0,12.0,11,left,Bor. M'gladbach,2024-06-30,2021-07-01,HCM Sports ...,Sin dato,Austria,,Left Winger,1.59,17.0,0.333,True
+Yvandro Borges Sanches,Yvandro Borges Sanches,18,1.75,Luxemburg,1.5,1.5,38,right,Bor. M'gladbach,2025-06-30,2022-07-01,Wasserman,Puma,Luxembourg,Cape Verde,Left Winger,0.59,28.9,1.0,True
+Jonas Hofmann,Jonas Hofmann,30,1.76,Heidelberg,13.0,16.0,23,right,Bor. M'gladbach,2025-06-30,2016-01-01,Dr. Marco Gutfleisch,Sin dato,Germany,,Right Winger,7.08,28.9,0.812,False
+Nathan Ngoumou,Nathan Ngoumou Minpole,23,1.83,Toulouse,5.0,7.0,19,right,Bor. M'gladbach,2027-06-30,2022-08-30,NexSt11,Puma,France,Cameroon,Right Winger,0.42,52.9,0.714,True
+Patrick Herrmann,Patrick Herrmann,32,1.79,Uchtelfangen,2.0,12.0,7,right,Bor. M'gladbach,2024-06-30,2010-01-01,PRO Profil GmbH,Puma,Germany,,Right Winger,13.08,17.0,0.167,False
+Marcus Thuram,Marcus Lilian Thuram-Ulien,25,1.92,Parma,32.0,40.0,10,right,Bor. M'gladbach,2023-06-30,2019-07-22,Sport Cover,Nike,France,Guadeloupe,Centre-Forward,3.53,4.9,0.8,True
+Koen Casteels,Koen Casteels,30,1.97,Bonheiden,8.0,14.0,1,left,VfL Wolfsburg,2024-06-30,2015-01-21,Relatives,Nike,Belgium,,Goalkeeper,8.03,17.0,0.571,True
+Pavao Pervan,Pavao Pervan,35,1.94,Livno,0.4,0.8,12,both,VfL Wolfsburg,2024-06-30,2018-07-01,ROOF,Sin dato,Austria,,Goalkeeper,4.59,17.0,0.5,True
+Philipp Schulze,Philipp Schulze,20,1.9,Desconocido,0.2,0.2,35,desconocido,VfL Wolfsburg,2026-06-30,2021-07-01,PRO Profil GmbH,adidas,Germany,,Goalkeeper,1.59,40.9,1.0,False
+Niklas Klinger,Niklas Klinger,27,1.87,Wolfsburg,0.1,0.1,30,right,VfL Wolfsburg,2025-06-30,2019-07-01,TPWE GmbH,Sin dato,Germany,,Goalkeeper,3.59,28.9,1.0,False
+Maxence Lacroix,Maxence Lacroix,23,1.9,Villeneuve-Saint-Georges,20.0,28.0,4,right,VfL Wolfsburg,2025-06-30,2020-08-25,Hexagon,Sin dato,France,Guadeloupe,Centre-Back,2.43,28.9,0.714,True
+Micky van de Ven,Micky van de Ven,22,1.93,Wormer,18.0,18.0,5,left,VfL Wolfsburg,2027-06-30,2021-08-31,Team Raiola,Sin dato,Netherlands,,Centre-Back,1.42,52.9,1.0,True
+Sebastiaan Bornauw,Sebastiaan Bornauw,24,1.91,Wemmel,8.5,14.0,3,right,VfL Wolfsburg,2026-06-30,2021-07-16,CAA Stellar,adidas,Belgium,,Centre-Back,1.54,40.9,0.607,True
+Paulo Otávio,Paulo Otávio,28,1.73,Ourinhos,6.5,8.0,6,left,VfL Wolfsburg,2023-06-30,2019-07-01,TFM Agency,Sin dato,Brazil,,Left-Back,3.59,4.9,0.812,True
+Nicolas Cozza,Nicolas Louis Marcel Cozza,24,1.78,Ganges,5.0,5.0,8,left,VfL Wolfsburg,2027-06-30,2023-01-25,Sin dato,Sin dato,France,Italy,Left-Back,0.02,52.9,1.0,True
+Ridle Baku,Bote Nzuzi Baku,25,1.76,Mainz,13.0,25.0,20,right,VfL Wolfsburg,2025-06-30,2020-10-01,AKA Global GmbH,adidas,Germany,DR Congo,Right-Back,2.33,28.9,0.52,False
+Kilian Fischer,Kilian Fischer,22,1.82,Miltenberg,2.0,2.0,2,both,VfL Wolfsburg,2027-06-30,2022-07-01,Robert Schneider,Sin dato,Germany,,Right-Back,0.59,52.9,1.0,False
+Bartol Franjic,Bartol Franjić,23,1.88,Zagreb,4.0,6.5,38,left,VfL Wolfsburg,2027-06-30,2022-07-01,Kostila,Sin dato,Croatia,,Defensive Midfield,0.59,52.9,0.615,True
+Josuha Guilavogui,Josuha Guilavogui,32,1.88,Toulon,3.0,14.0,29,right,VfL Wolfsburg,2023-06-30,2016-07-01,Relatives,Sin dato,France,Guinea,Defensive Midfield,6.58,4.9,0.214,True
+Maximilian Arnold,Maximilian Arnold,28,1.84,Riesa,17.0,19.0,27,left,VfL Wolfsburg,2026-06-30,2012-01-01,Karl M. Herzog ...,Sin dato,Germany,,Central Midfield,11.08,40.9,0.895,False
+Mattias Svanberg,Mattias Olof Svanberg,24,1.85,Malmö,15.0,15.0,32,right,VfL Wolfsburg,2027-06-30,2022-07-16,MD Management,Sin dato,Sweden,,Central Midfield,0.54,52.9,1.0,True
+Yannick Gerhardt,Yannick Gerhardt,29,1.84,Würselen,7.0,12.0,31,left,VfL Wolfsburg,2025-06-30,2016-07-01,Stephan Engels,Sin dato,Germany,,Central Midfield,6.58,28.9,0.583,False
+Kevin Paredes,Kevin Alexander Paredes,20,1.7,"South Riding, Virginia",5.0,5.0,40,left,VfL Wolfsburg,2026-06-30,2022-01-28,Sin dato,Sin dato,United States,Dominican Republic,Left Midfield,1.01,40.9,1.0,True
+Felix Nmecha,Felix Nmecha,22,1.9,Hamburg,8.0,8.0,22,right,VfL Wolfsburg,2024-06-30,2021-07-21,Sin dato,Sin dato,Germany,England,Attacking Midfield,1.53,17.0,1.0,False
+Jakub Kaminski,Jakub Kamiński,20,1.79,Ruda Śląska,10.0,10.0,16,right,VfL Wolfsburg,2027-06-30,2022-07-01,BMG-SPORT,adidas,Poland,,Left Winger,0.59,52.9,1.0,True
+Patrick Wimmer,Patrick Wimmer,21,1.82,Tulln,12.0,12.0,39,desconocido,VfL Wolfsburg,2027-06-30,2022-07-01,More than Sport GmbH,Puma,Austria,,Right Winger,0.59,52.9,1.0,True
+Luca Waldschmidt,Gian-Luca Waldschmidt,26,1.81,Siegen,3.0,20.0,7,left,VfL Wolfsburg,2025-06-30,2021-08-22,Sports360 GmbH,Sin dato,Germany,,Second Striker,1.44,28.9,0.15,False
+Lukas Nmecha,Lukas Okechukwu Nmecha,24,1.85,Hamburg,14.0,18.0,10,right,VfL Wolfsburg,2025-06-30,2021-07-16,Sin dato,Sin dato,Germany,England,Centre-Forward,1.54,28.9,0.778,False
+Jonas Wind,Jonas Older Wind,24,1.9,Hvidovre,14.0,14.0,23,right,VfL Wolfsburg,2026-06-30,2022-01-31,People In Sport,Sin dato,Denmark,,Centre-Forward,1.0,40.9,1.0,True
+Omar Marmoush,عمر مرموش | Omar Khaled Mohamed Marmoush,24,1.83,Kairo,6.0,6.0,33,right,VfL Wolfsburg,2023-06-30,2020-07-01,CAA Stellar,Sin dato,Egypt,Canada,Centre-Forward,2.58,4.9,1.0,True
+Dzenan Pejcinovic,Dženan Pejčinović,18,1.88,München,1.0,1.0,18,left,VfL Wolfsburg,2027-06-30,2022-07-14,Karl M. Herzog ...,Sin dato,Germany,Montenegro,Centre-Forward,0.55,52.9,1.0,False
+Mark Flekken,Mark Flekken,29,1.95,Bocholtz,7.0,7.0,26,both,SC Freiburg,,2018-07-01,SEG,Sin dato,Netherlands,,Goalkeeper,4.59,,1.0,True
+Noah Atubolu,Noah Atubolu,20,1.9,Freiburg im Breisgau,2.0,2.0,21,right,SC Freiburg,,2021-07-01,Unique Sports Group,Sin dato,Germany,Nigeria,Goalkeeper,1.59,,1.0,False
+Benjamin Uphoff,Benjamin Uphoff,29,1.92,Burghausen,0.5,0.6,1,right,SC Freiburg,,2020-08-05,Karl M. Herzog ...,Sin dato,Germany,,Goalkeeper,2.49,,0.833,False
+Philipp Lienhart,Philipp Lienhart,26,1.89,Lilienfeld,20.0,20.0,3,right,SC Freiburg,2024-06-30,2018-07-01,YOU FIRST,Nike,Austria,,Centre-Back,4.59,17.0,1.0,True
+Matthias Ginter,Matthias Lukas Ginter,29,1.91,Freiburg im Breisgau,20.0,35.0,28,right,SC Freiburg,2027-06-30,2022-07-01,Unique Sports Group,Sin dato,Germany,,Centre-Back,0.59,52.9,0.571,False
+Manuel Gulde,Manuel Gulde,32,1.84,Mannheim,1.7,4.0,5,right,SC Freiburg,,2016-07-01,Unique Sports Group,Sin dato,Germany,,Centre-Back,6.58,,0.425,False
+Kenneth Schmidt,Tan-Kenneth Jerico Leka-Schmidt,20,1.87,Freiburg im Breisgau,0.75,0.75,35,left,SC Freiburg,,2023-01-01,Relatives,Sin dato,Germany,,Centre-Back,0.08,,1.0,False
+Christian Günter,Christian Günter,30,1.84,Villingen-Schwenningen,10.0,12.0,30,left,SC Freiburg,,2012-07-01,Unique Sports Group,Sin dato,Germany,,Left-Back,10.58,,0.833,False
+Kimberly Ezekwem,Kimberly Chiwetalu Akwaeze Ezekwem,21,1.87,München,0.35,0.35,24,left,SC Freiburg,,2021-07-01,CN Sports,Sin dato,Germany,Nigeria,Left-Back,1.59,,1.0,False
+Kiliann Sildillia,Kiliann Eric Sildillia,20,1.86,Montigny-lès-Metz,12.0,12.0,25,right,SC Freiburg,2026-06-30,2021-07-01,ROGON,Sin dato,France,Guadeloupe,Right-Back,1.59,40.9,1.0,True
+Lukas Kübler,Lukas Kübler,30,1.82,Bonn,3.0,3.0,17,right,SC Freiburg,,2015-07-01,ROOF,Sin dato,Germany,,Right-Back,7.59,,1.0,False
+Jonathan Schmid,Jonathan Schmid,32,1.79,Strasbourg,1.2,5.0,7,right,SC Freiburg,,2019-07-01,Unique Sports Group,Sin dato,France,,Right-Back,3.59,,0.24,True
+Yannik Keitel,Yannik Keitel,23,1.86,Breisach am Rhein,4.0,4.0,14,both,SC Freiburg,2024-06-30,2020-04-16,Unique Sports Group,Sin dato,Germany,,Defensive Midfield,2.79,17.0,1.0,False
+Nicolas Höfler,Nicolas Höfler,33,1.81,Überlingen,2.5,4.5,27,right,SC Freiburg,,2010-07-01,Sin dato,Sin dato,Germany,,Defensive Midfield,12.59,,0.556,False
+Maximilian Eggestein,Maximilian Eggestein,26,1.81,Hannover,8.0,30.0,8,right,SC Freiburg,2025-06-30,2021-08-18,ROOF,Sin dato,Germany,,Central Midfield,1.45,28.9,0.267,False
+Merlin Röhl,Merlin Röhl,20,1.92,Berlin,2.0,2.0,34,both,SC Freiburg,,2022-08-17,sportlobby,Sin dato,Germany,,Central Midfield,0.46,,1.0,False
+Robert Wagner,Robert Wagner,19,1.81,Lahr,0.9,0.9,23,right,SC Freiburg,2024-06-30,2022-07-01,VIDA 11,Sin dato,Germany,,Central Midfield,0.59,17.0,1.0,False
+Daniel-Kofi Kyereh,Daniel-Kofi Kyereh,27,1.79,Accra,8.0,8.0,11,right,SC Freiburg,,2022-07-01,Alfaria sports GmbH,Sin dato,Ghana,Germany,Attacking Midfield,0.59,,1.0,False
+Vincenzo Grifo,Vincenzo Grifo,30,1.8,Pforzheim,12.0,12.0,32,right,SC Freiburg,,2019-09-02,ROOF,Sin dato,Italy,,Left Winger,3.41,,1.0,True
+Noah Weißhaupt,Noah Raphael Weißhaupt,21,1.81,Rostock,2.5,2.5,33,right,SC Freiburg,,2021-07-01,Unique Sports Group,Puma,Germany,,Left Winger,1.59,,1.0,False
+Ritsu Doan,堂安 律,24,1.72,"Amagasaki, Hyogo",15.0,15.0,42,left,SC Freiburg,,2022-07-05,CAA Stellar,Puma,Japan,,Right Winger,0.57,,1.0,True
+Roland Sallai,Roland Sallai,25,1.83,Budapest,10.0,16.0,22,both,SC Freiburg,2025-06-30,2018-08-31,World Soccer Agency,Nike,Hungary,,Right Winger,4.42,28.9,0.625,True
+Woo-yeong Jeong,정우영,23,1.79,Ulsan,4.0,5.5,29,right,SC Freiburg,2025-06-30,2019-07-01,Apertura Sports GmbH,Sin dato,"Korea, South",,Second Striker,3.59,28.9,0.727,True
+Michael Gregoritsch,Michael Gregoritsch,29,1.93,Graz,8.0,20.0,38,left,SC Freiburg,,2022-07-08,ROGON,adidas,Austria,,Centre-Forward,0.57,,0.4,True
+Lucas Höler,Lucas Höler,28,1.84,Achim,5.0,6.5,9,right,SC Freiburg,,2018-01-01,Unique Sports Group,Sin dato,Germany,,Centre-Forward,5.08,,0.769,False
+Nils Petersen,Nils Petersen,34,1.88,Wernigerode,1.5,12.0,18,right,SC Freiburg,2023-06-30,2015-07-01,Relatives,adidas,Germany,,Centre-Forward,7.59,4.9,0.125,False
+Oliver Baumann,Oliver Baumann,32,1.87,Breisach am Rhein,4.5,10.0,1,right,TSG Hoffenheim,2024-06-30,2014-07-01,CN Sports,adidas,Germany,,Goalkeeper,8.59,17.0,0.45,False
+Philipp Pentke,Philipp Pentke,38,1.91,Freiberg,0.3,0.4,12,right,TSG Hoffenheim,2023-06-30,2019-07-01,Bigpoint,HashtagOne,Germany,,Goalkeeper,3.59,4.9,0.75,False
+Luca Philipp,Luca Philipp,22,1.92,Stuttgart,0.3,0.3,37,desconocido,TSG Hoffenheim,2024-06-30,2020-07-31,Relatives,Sin dato,Germany,,Goalkeeper,2.5,17.0,1.0,False
+Nahuel Noll,Nahuel Nicolas Noll,20,1.88,München,0.25,0.25,36,both,TSG Hoffenheim,2025-06-30,2021-07-01,VIDA 11,Sin dato,Germany,Spain,Goalkeeper,1.59,28.9,1.0,False
+Ozan Kabak,Ozan Muhammed Kabak,23,1.87,Ankara,10.0,32.0,5,right,TSG Hoffenheim,2026-06-30,2022-07-23,F-F SPORT,Nike,Turkey,,Centre-Back,0.53,40.9,0.312,True
+Stanley Nsoki,Stanley Pierre Nsoki,24,1.84,Poissy,8.5,12.0,34,left,TSG Hoffenheim,2027-06-30,2022-08-03,ROGON,Sin dato,France,DR Congo,Centre-Back,0.5,52.9,0.708,True
+Kevin Akpoguma,Kevin John Ufuoma Akpoguma,28,1.92,Neustadt an der Weinstraße,4.0,12.0,25,right,TSG Hoffenheim,2024-06-30,2013-07-01,Unique Sports Group,adidas,Nigeria,Germany,Centre-Back,9.59,17.0,0.333,False
+Kevin Vogt,Kevin Vogt,31,1.94,Witten,3.5,17.0,22,right,TSG Hoffenheim,2025-06-30,2016-07-01,ROOF,Sin dato,Germany,,Centre-Back,6.58,28.9,0.206,False
+John Anthony Brooks,John Anthony Brooks,30,1.94,Berlin,3.0,15.0,23,left,TSG Hoffenheim,2024-06-30,2023-01-26,ROGON,Sin dato,United States,Germany,Centre-Back,0.01,17.0,0.2,False
+Eduardo Quaresma,Eduardo Filipe Quaresma Vieira Coimbra Simões,21,1.85,Barreiro,3.0,7.0,26,right,TSG Hoffenheim,2023-06-30,2022-08-04,Proeleven S.A.,adidas,Portugal,,Centre-Back,0.49,4.9,0.429,True
+Ermin Bicakcic,Ermin Bičakčić,33,1.85,Zvornik,1.0,4.0,4,right,TSG Hoffenheim,2023-06-30,2014-07-01,Sport Business ...,adidas,Bosnia-Herzegovina,Germany,Centre-Back,8.59,4.9,0.25,False
+Angeliño,Angeliño,26,1.71,Coristanco,14.0,35.0,11,left,TSG Hoffenheim,2023-06-30,2022-08-08,VIDA 11,Nike,Spain,,Left-Back,0.48,4.9,0.4,True
+Pavel Kaderabek,Pavel Kadeřábek,31,1.82,Praha,4.0,20.0,3,right,TSG Hoffenheim,2025-06-30,2015-07-01,no agent,Sin dato,Czech Republic,,Right-Back,7.59,28.9,0.2,True
+Justin Che,Justin Isiah Che,19,1.85,"Richardson, Texas",2.0,3.0,24,right,TSG Hoffenheim,2023-06-30,2023-01-18,CAA Stellar,Nike,United States,Germany,Right-Back,0.04,4.9,0.667,False
+Angelo Stiller,Angelo Stiller,22,1.83,München,6.0,7.0,13,left,TSG Hoffenheim,2025-06-30,2021-07-01,Gol International,Sin dato,Germany,,Defensive Midfield,1.59,28.9,0.857,False
+Sebastian Rudy,Sebastian Rudy,33,1.8,Villingen-Schwenningen,1.5,15.0,16,right,TSG Hoffenheim,2023-06-30,2021-07-01,Relatives,Nike,Germany,,Defensive Midfield,1.59,4.9,0.1,False
+Dennis Geiger,Dennis Geiger,24,1.73,Mosbach,9.0,13.0,8,right,TSG Hoffenheim,2027-06-30,2016-07-01,WINStar Management,Sin dato,Germany,,Central Midfield,6.58,52.9,0.692,False
+Grischa Prömel,Grischa Prömel,28,1.84,Stuttgart,7.5,7.5,6,right,TSG Hoffenheim,2026-06-30,2022-07-01,Unique Sports Group,Sin dato,Germany,,Central Midfield,0.59,40.9,1.0,False
+Thomas Delaney,Thomas Joseph Delaney,31,1.82,Frederiksberg,3.0,27.0,17,left,TSG Hoffenheim,2023-06-30,2023-01-30,Elite Sports ...,Sin dato,Denmark,United States,Central Midfield,0.0,4.9,0.111,True
+Finn Ole Becker,Finn Ole Becker,22,1.77,Elmshorn,1.0,2.5,20,left,TSG Hoffenheim,2026-06-30,2022-07-01,Sports360 GmbH,Sin dato,Germany,,Central Midfield,0.59,40.9,0.4,False
+Umut Tohumcu,Umut Deger Tohumcu,18,1.75,Offenburg,1.0,1.0,40,both,TSG Hoffenheim,2026-06-30,2023-01-18,ROGON,adidas,Germany,Turkey,Central Midfield,0.04,40.9,1.0,False
+Robert Skov,Robert Faxe Skov,26,1.85,Marbella,9.0,14.0,29,left,TSG Hoffenheim,2024-06-30,2019-07-29,Elite Sports ...,Sin dato,Denmark,,Right Midfield,3.51,17.0,0.643,True
+Christoph Baumgartner,Christoph Baumgartner,23,1.8,Horn,20.0,22.0,14,right,TSG Hoffenheim,2025-06-30,2019-01-15,YOU FIRST,Sin dato,Austria,,Attacking Midfield,4.04,28.9,0.909,True
+Tom Bischof,Tom Bischof,17,1.76,Aschaffenburg,3.5,3.5,39,left,TSG Hoffenheim,2025-06-30,2021-07-01,Agent is known - Player under 18,Sin dato,Germany,,Attacking Midfield,1.59,28.9,1.0,False
+Muhammed Damar,Muhammed Mehmet Damar,19,1.85,Berlin,1.0,1.0,35,both,TSG Hoffenheim,2026-06-30,2022-07-01,EMG Mundial,Sin dato,Germany,Turkey,Attacking Midfield,0.59,40.9,1.0,False
+Jacob Bruun Larsen,Jacob Bruun Larsen,24,1.83,Lyngby,4.0,20.0,7,right,TSG Hoffenheim,2024-06-30,2020-01-31,Boutique Transfers,Nike,Denmark,,Left Winger,3.0,17.0,0.2,True
+Kasper Dolberg,Kasper Dolberg Rasmussen,25,1.87,Silkeborg,9.0,23.0,19,right,TSG Hoffenheim,2023-06-30,2023-01-02,Rafaela Pimenta,adidas,Denmark,,Centre-Forward,0.08,4.9,0.391,True
+Andrej Kramaric,Andrej Kramarić,31,1.77,Zagreb,9.0,38.0,27,right,TSG Hoffenheim,2025-06-30,2016-07-01,Sin dato,adidas,Croatia,,Centre-Forward,6.58,28.9,0.237,True
+Ihlas Bebou,Ihlas Bebou,29,1.83,Aledjo Kadara,7.0,16.0,9,right,TSG Hoffenheim,2026-06-30,2019-07-01,Wasserman,Sin dato,Togo,Germany,Centre-Forward,3.59,40.9,0.438,False
+Munas Dabbur,מואנס דאבור,30,1.82,Nazareth,4.0,15.0,10,right,TSG Hoffenheim,2024-06-30,2020-01-07,Soccer Mondial AG,Nike,Israel,,Centre-Forward,3.07,17.0,0.267,True
+Fisnik Asllani,Fisnik Asllani,20,1.88,Berlin,0.8,0.8,44,both,TSG Hoffenheim,2026-06-30,2022-01-04,ROGON,Sin dato,Germany,Kosovo,Centre-Forward,1.07,40.9,1.0,False
+Frederik Rönnow,Frederik Riis Rønnow,30,1.88,Horsens,3.5,3.5,1,right,Union Berlin,2024-06-30,2021-07-20,Boutique Transfers,adidas,Denmark,,Goalkeeper,1.53,17.0,1.0,True
+Lennart Grill,Hannes Lennart Grill,24,1.92,Idar-Oberstein,1.0,1.5,37,right,Union Berlin,2023-06-30,2022-07-01,Soccertalk GmbH,Sin dato,Germany,,Goalkeeper,0.59,4.9,0.667,False
+Jakob Busk,Jakob Busk Jensen,29,1.89,Kopenhagen,0.25,0.8,12,right,Union Berlin,2024-06-30,2016-01-15,Relatives,Sin dato,Denmark,,Goalkeeper,7.04,17.0,0.312,True
+Diogo Leite,Diogo Filipe Monteiro Pinto Leite,24,1.9,Porto,12.0,12.0,4,left,Union Berlin,2023-06-30,2022-07-16,Sin dato,Sin dato,Portugal,,Centre-Back,0.54,4.9,1.0,True
+Danilho Doekhi,Danilho Raimundo Doekhi,24,1.9,Rotterdam,12.0,12.0,5,right,Union Berlin,2025-06-30,2022-07-01,Wasserman,Sin dato,Netherlands,Suriname,Centre-Back,0.59,28.9,1.0,True
+Paul Jaeckel,Paul Jaeckel,24,1.86,Eisenhüttenstadt,5.5,7.5,3,right,Union Berlin,,2021-07-01,Karl M. Herzog ...,adidas,Germany,,Centre-Back,1.59,,0.733,False
+Robin Knoche,Robin Knoche,30,1.89,Braunschweig,5.0,12.0,31,right,Union Berlin,2024-06-30,2020-08-04,Sports360 GmbH,Sin dato,Germany,,Centre-Back,2.49,17.0,0.417,False
+Timo Baumgartl,Timo Baumgartl,27,1.9,Böblingen,3.5,15.0,25,right,Union Berlin,2023-06-30,2021-07-01,CN Sports,adidas,Germany,,Centre-Back,1.59,4.9,0.233,False
+Jérôme Roussillon,Jérôme Roussillon,30,1.72,Sarcelles,3.0,20.0,26,left,Union Berlin,,2023-01-12,Only Pro Sport,Nike,Guadeloupe,France,Left-Back,0.05,,0.15,True
+Niko Gießelmann,Niko Gießelmann,31,1.82,Hannover,2.0,4.0,23,left,Union Berlin,2023-06-30,2020-07-15,SMG GmbH,Sin dato,Germany,,Left-Back,2.55,4.9,0.5,False
+Josip Juranovic,Josip Juranović,27,1.73,Zagreb,9.0,9.0,18,right,Union Berlin,2027-06-30,2023-01-22,FSB – ...,Sin dato,Croatia,,Right-Back,0.02,52.9,1.0,True
+Christopher Trimmel,Christopher Trimmel,36,1.89,Oberpullendorf,0.8,1.2,28,right,Union Berlin,2024-06-30,2014-07-01,ROOF,adidas,Austria,,Right-Back,8.59,17.0,0.667,True
+Rani Khedira,Rani Khedira,29,1.89,Stuttgart,8.0,10.0,8,right,Union Berlin,,2021-07-01,NGM SPORTS,Sin dato,Germany,Tunisia,Defensive Midfield,1.59,,0.8,False
+Morten Thorsby,Morten Thorsby,27,1.88,Oslo,7.0,7.0,2,right,Union Berlin,2025-06-30,2022-07-19,Pando,adidas,Norway,,Central Midfield,0.54,28.9,1.0,True
+Janik Haberer,Janik Haberer,29,1.86,Wangen im Allgäu,7.0,10.0,19,right,Union Berlin,2025-06-30,2022-07-01,Unique Sports Group,Puma,Germany,,Central Midfield,0.59,28.9,0.7,False
+András Schäfer,András Schäfer,24,1.78,Szombathely,5.0,5.0,13,both,Union Berlin,,2022-01-21,EM Sports Consulting,Sin dato,Hungary,,Central Midfield,1.03,,1.0,True
+Aïssa Laïdouni,Aïssa Bilal Laïdouni,26,1.81,Montfermeil,4.0,4.0,20,right,Union Berlin,,2023-01-27,World in Motion,Sin dato,Tunisia,France,Central Midfield,0.01,,1.0,True
+Paul Seguin,Paul Seguin,28,1.85,Magdeburg,3.0,3.0,14,right,Union Berlin,,2022-07-01,think forward,Nike,Germany,,Central Midfield,0.59,,1.0,False
+Levin Öztunali,Levin Mete Öztunali,27,1.84,Hamburg,1.5,6.5,7,right,Union Berlin,,2021-07-01,CAA Stellar,Nike,Germany,,Central Midfield,1.59,,0.231,False
+Kevin Möhwald,Kevin Möhwald,29,1.82,Erfurt,0.7,4.0,30,right,Union Berlin,,2021-08-30,Karl M. Herzog ...,Sin dato,Germany,,Central Midfield,1.42,,0.175,False
+Milos Pantovic,Милош Пантовић,26,1.86,München,1.8,2.2,32,right,Union Berlin,,2022-07-01,ROOF,Puma,Serbia,Germany,Attacking Midfield,0.59,,0.818,False
+Tim Maciejewski,Tim Luis Maciejewski,22,1.86,Berlin,0.35,0.35,16,right,Union Berlin,2023-06-30,2020-07-01,think forward,Sin dato,Germany,,Right Winger,2.58,4.9,1.0,False
+Sheraldo Becker,Sheraldo Becker,28,1.8,Amsterdam,15.0,15.0,27,right,Union Berlin,2024-06-30,2019-07-01,Sports360 GmbH,Sin dato,Suriname,Netherlands,Second Striker,3.59,17.0,1.0,True
+Jamie Leweling,Jamie Leweling,22,1.84,Nürnberg,3.5,4.5,40,both,Union Berlin,2026-06-30,2022-07-01,Sports eXcellence ...,Puma,Germany,Ghana,Second Striker,0.59,40.9,0.778,False
+Jordan,Jordan,27,1.91,"Washington, D. C.",9.0,10.0,45,right,Union Berlin,2026-06-30,2022-07-01,Sin dato,Sin dato,United States,France,Centre-Forward,0.59,40.9,0.9,True
+Kevin Behrens,Kevin Behrens,32,1.85,Bremen,1.5,1.5,17,both,Union Berlin,2024-06-30,2021-07-01,B O K S,Sin dato,Germany,,Centre-Forward,1.59,17.0,1.0,False
+Sven Michel,Sven Michel,32,1.77,Freudenberg,1.2,1.25,11,left,Union Berlin,2024-06-30,2022-01-31,Karl M. Herzog ...,Sin dato,Germany,,Centre-Forward,1.0,17.0,0.96,False
+Rafal Gikiewicz,Rafał Gikiewicz,35,1.9,Olsztyn,1.2,1.5,1,right,FC Augsburg,2023-06-30,2020-07-01,Wasserman,adidas,Poland,,Goalkeeper,2.58,4.9,0.8,True
+Tomas Koubek,Tomáš Koubek,30,1.97,Hradec Králové,1.0,7.0,40,right,FC Augsburg,2024-06-30,2019-08-06,SPORT INVEST,Sin dato,Czech Republic,,Goalkeeper,3.49,17.0,0.143,True
+Daniel Klein,Daniel Klein,22,1.93,Heidelberg,0.3,0.3,25,right,FC Augsburg,2025-06-30,2021-07-02,Sport Business ...,Sin dato,Germany,,Goalkeeper,1.58,28.9,1.0,False
+Benjamin Leneis,Benjamin Leneis,24,1.95,München,0.15,0.3,39,both,FC Augsburg,2023-06-30,2018-10-24,Sin dato,Sin dato,Germany,,Goalkeeper,4.27,4.9,0.5,False
+Felix Uduokhai,Ohis Felix Uduokhai,25,1.92,Annaberg-Buchholz,10.0,16.0,19,left,FC Augsburg,2024-06-30,2020-07-01,CN Sports,Nike,Germany,Nigeria,Centre-Back,2.58,17.0,0.625,False
+Reece Oxford,Reece Joel Oxford,24,1.9,London,9.0,12.0,4,right,FC Augsburg,2025-06-30,2019-08-02,CAA Base Ltd,Sin dato,England,Jamaica,Centre-Back,3.5,28.9,0.75,True
+Jeffrey Gouweleeuw,Jeffrey Gouweleeuw,31,1.87,Heemskerk,3.5,12.0,6,right,FC Augsburg,2024-06-30,2016-01-09,SEG,Under Armour,Netherlands,,Centre-Back,7.06,17.0,0.292,True
+Maximilian Bauer,Maximilian Bauer,23,1.89,Vilshofen,3.5,3.5,23,right,FC Augsburg,2027-06-30,2022-07-01,Robert Schneider,Sin dato,Germany,,Centre-Back,0.59,52.9,1.0,False
+Iago,Iago,26,1.81,Monte Azul Paulista,5.5,6.5,22,left,FC Augsburg,2024-06-30,2019-07-01,C.R,Sin dato,Brazil,,Left-Back,3.59,17.0,0.846,True
+Mads Pedersen,Mads Giersing Valentin Pedersen,26,1.74,Hørsholm,2.5,2.5,3,left,FC Augsburg,2024-06-30,2019-07-01,Nordic Sky,Nike,Denmark,,Left-Back,3.59,17.0,1.0,True
+David Colina,David Čolina,22,1.74,Zagreb,1.5,1.5,38,left,FC Augsburg,2027-06-30,2023-01-14,P&P Sport ...,Nike,Croatia,,Left-Back,0.05,52.9,1.0,True
+Aaron Zehnter,Aaron Zehnter,18,1.8,Sonderhofen,0.3,0.3,42,left,FC Augsburg,2024-06-30,2022-07-01,Karl M. Herzog ...,Sin dato,Germany,,Left-Back,0.59,17.0,1.0,False
+Robert Gumny,Robert Gumny,24,1.82,Poznań,3.5,5.0,2,right,FC Augsburg,2025-06-30,2020-09-02,Fabryka Futbolu,Puma,Poland,,Right-Back,2.41,28.9,0.7,True
+Niklas Dorsch,Niklas Bernd Dorsch,25,1.78,Lichtenfels,8.0,10.0,30,right,FC Augsburg,2026-06-30,2021-07-08,CN Sports,Sin dato,Germany,,Defensive Midfield,1.57,40.9,0.8,False
+Renato Veiga,Renato Palma Veiga,19,1.9,Lisboa,1.0,1.0,8,left,FC Augsburg,2023-06-30,2023-01-31,Mondo Victory,Sin dato,Portugal,,Defensive Midfield,0.0,4.9,1.0,True
+Tobias Strobl,Tobias Strobl,32,1.88,München,0.7,8.0,5,right,FC Augsburg,2023-06-30,2020-07-01,CN Sports,Sin dato,Germany,,Defensive Midfield,2.58,4.9,0.088,False
+Julian Baumgartlinger,Julian Baumgartlinger,35,1.84,Salzburg,0.6,6.0,14,right,FC Augsburg,2023-06-30,2022-08-16,PRO Profil GmbH,Sin dato,Austria,,Defensive Midfield,0.46,4.9,0.1,True
+Arne Maier,Arne Maier,24,1.86,Ludwigsfelde,5.5,24.0,10,right,FC Augsburg,2025-06-30,2022-07-01,11WINS,Puma,Germany,,Central Midfield,0.59,28.9,0.229,False
+Elvis Rexhbecaj,Elvis Rexhbeçaj,25,1.82,"Gjonaj, Prizren",3.5,8.0,13,left,FC Augsburg,2026-06-30,2022-07-27,Soccertalk GmbH,Sin dato,Germany,Kosovo,Central Midfield,0.51,40.9,0.438,False
+Arne Engels,Arne Engels,19,1.85,Desconocido,3.5,3.5,27,right,FC Augsburg,2027-06-30,2023-01-03,Wasserman,Sin dato,Belgium,,Central Midfield,0.08,52.9,1.0,True
+Fredrik Jensen,Hans Fredrik Jensen,25,1.83,Porvoo,2.5,3.0,24,right,FC Augsburg,2025-06-30,2018-07-01,V4S,Sin dato,Finland,,Attacking Midfield,4.59,28.9,0.833,True
+Mert Kömür,Mert Kömür,17,1.83,Dachau,,,20,both,FC Augsburg U19,2027-06-30,2022-07-01,Agent is known - Player under 18,adidas,Germany,Turkey,Attacking Midfield,0.59,52.9,,False
+Rubén Vargas,Rubén Estephan Vargas Martínez,24,1.79,Adligenswil,6.0,13.0,16,right,FC Augsburg,2025-06-30,2019-07-01,IFM,Sin dato,Switzerland,Dominican Republic,Left Winger,3.59,28.9,0.462,True
+Nathanaël Mbuku,Nathanaël Mbuku,21,1.7,Villeneuve-Saint-Georges,4.0,9.0,34,left,FC Augsburg,2027-06-30,2023-01-30,BS Group - BS Law,Sin dato,France,DR Congo,Left Winger,0.0,52.9,0.444,True
+André Hahn,André Hahn,32,1.85,Otterndorf,2.0,8.0,28,right,FC Augsburg,2023-06-30,2018-07-01,Sports360 GmbH,adidas,Germany,,Right Winger,4.59,4.9,0.25,False
+Noah Joel Sarenren Bazee,Noah Joel Sarenren Bazee,26,1.83,Celle,0.8,1.5,17,right,FC Augsburg,2024-06-30,2019-07-01,Rummenigge Sport ...,Puma,Germany,Nigeria,Right Winger,3.59,17.0,0.533,False
+Daniel Caligiuri,Daniel Caligiuri,35,1.82,Villingen-Schwenningen,0.6,7.5,20,right,FC Augsburg,2023-06-30,2020-07-01,Caligiuri Sports,Sin dato,Italy,Germany,Right Winger,2.58,4.9,0.08,False
+Ermedin Demirovic,Ermedin Demirović,25,1.85,Hamburg,12.0,12.0,9,right,FC Augsburg,2026-06-30,2022-07-08,PRO Profil GmbH,Nike,Bosnia-Herzegovina,Germany,Centre-Forward,0.57,40.9,1.0,False
+Mergim Berisha,Mergim Berisha,25,1.88,Berchtesgaden,12.0,12.0,11,right,FC Augsburg,2023-06-30,2022-08-31,ROGON,adidas,Germany,,Centre-Forward,0.42,4.9,1.0,False
+Dion Beljo,Dion Drena Beljo,21,1.95,Zagreb,6.5,6.5,7,left,FC Augsburg,2027-06-30,2023-01-13,ROOF,Sin dato,Croatia,,Centre-Forward,0.05,52.9,1.0,True
+Kelvin Yeboah,Kelvin Kwarteng Yeboah,23,1.85,Accra,3.5,5.5,45,right,FC Augsburg,2023-06-30,2023-01-18,P&P Sport ...,Sin dato,Italy,Ghana,Centre-Forward,0.04,4.9,0.636,True
+Irvin Cardona,Irvin Cardona,25,1.85,Nîmes,2.5,8.0,48,right,FC Augsburg,2027-06-30,2023-01-18,Wasserman,Sin dato,France,Malta,Centre-Forward,0.04,52.9,0.312,True
+Florian Müller,Florian Müller,25,1.9,Saarlouis,1.5,10.0,1,left,VfB Stuttgart,2025-06-30,2021-07-01,PRO Profil GmbH,Sin dato,Germany,,Goalkeeper,1.59,28.9,0.15,False
+Fabian Bredlow,Fabian Bredlow,28,1.9,Berlin,1.5,1.5,33,both,VfB Stuttgart,2024-06-30,2019-07-01,SEG,Sin dato,Germany,,Goalkeeper,3.59,17.0,1.0,False
+Florian Schock,Florian Schock,21,2.0,Ostfildern,0.2,0.2,42,right,VfB Stuttgart,2024-06-30,2021-09-07,Relatives,Sin dato,Germany,,Goalkeeper,1.4,17.0,1.0,False
+Konstantinos Mavropanos,Κωνσταντίνος Μαυροπάνος,25,1.94,Athens,15.0,17.0,5,right,VfB Stuttgart,2025-06-30,2022-07-01,Konstantinos Farras,Sin dato,Greece,,Centre-Back,0.59,28.9,0.882,True
+Hiroki Ito,伊藤 洋輝,23,1.88,"Hamamatsu, Shizuoka",7.5,7.5,21,left,VfB Stuttgart,2025-06-30,2022-07-01,Universal Sports ...,Sin dato,Japan,,Centre-Back,0.59,28.9,1.0,True
+Waldemar Anton,Рипцов-Антон Владимир Александрович,26,1.89,Almalyk,4.5,15.0,2,right,VfB Stuttgart,2025-06-30,2020-07-28,AKA Global GmbH,Puma,Germany,,Centre-Back,2.51,28.9,0.3,False
+Dan-Axel Zagadou,Dan-Axel Zagadou,23,1.96,Créteil,3.5,35.0,23,left,VfB Stuttgart,2026-06-30,2022-09-19,Sin dato,Sin dato,France,Cote d'Ivoire,Centre-Back,0.37,40.9,0.1,True
+Antonis Aidonis,Antonis Aidonis,21,1.86,Neustadt an der Weinstraße,0.35,0.5,37,right,VfB Stuttgart,2023-06-30,2020-07-24,MK Sport Consulting,Nike,Germany,Greece,Centre-Back,2.52,4.9,0.7,False
+Borna Sosa,Borna Sosa,25,1.87,Zagreb,15.0,23.0,24,left,VfB Stuttgart,2025-06-30,2018-07-01,CAA Stellar,Sin dato,Croatia,Germany,Left-Back,4.59,28.9,0.652,False
+Josha Vagnoman,Josha Mamadou Karaboue Vagnoman,22,1.9,Hamburg,5.0,5.0,4,right,VfB Stuttgart,2026-06-30,2022-07-09,FTC,adidas,Germany,Cote d'Ivoire,Right-Back,0.56,40.9,1.0,False
+Pascal Stenzel,Pascal Stenzel,27,1.83,Bünde,1.5,6.5,15,right,VfB Stuttgart,2024-06-30,2020-07-01,Unique Sports Group,Sin dato,Germany,,Right-Back,2.58,17.0,0.231,False
+Wataru Endo,遠藤 航,30,1.78,"Yokohama, Kanagawa",6.5,10.0,3,right,VfB Stuttgart,2024-06-30,2020-07-01,Universal Sports ...,Puma,Japan,,Defensive Midfield,2.58,17.0,0.65,True
+Atakan Karazor,Atakan Karazor,26,1.91,Essen,4.5,4.5,16,right,VfB Stuttgart,2026-06-30,2019-07-01,EMG Mundial,adidas,Germany,,Defensive Midfield,3.59,40.9,1.0,False
+Enzo Millot,Enzo Millot,20,1.74,Lucé,2.5,2.5,8,left,VfB Stuttgart,2025-06-30,2021-08-14,Klan Soccer FZCO,Sin dato,France,Martinique,Central Midfield,1.46,28.9,1.0,True
+Nikolas Nartey,Nikolas Terkelsen Nartey,23,1.85,"Bagsværd, Copenhagen",1.8,1.8,28,left,VfB Stuttgart,2025-06-30,2019-08-29,Boutique Transfers,Sin dato,Denmark,Ghana,Central Midfield,3.43,28.9,1.0,True
+Genki Haraguchi,原口 元気,32,1.78,"Kumagaya, Saitama",2.0,4.5,17,right,VfB Stuttgart,2024-06-30,2023-01-30,PRO Profil GmbH,Nike,Japan,,Attacking Midfield,0.0,17.0,0.444,True
+Lilian Egloff,Lilian Egloff,20,1.82,Heilbronn,1.5,1.5,25,right,VfB Stuttgart,2024-06-30,2020-07-01,VIDA 11,Sin dato,Germany,,Attacking Midfield,2.58,17.0,1.0,False
+Ömer Beyaz,Ömer Faruk Beyaz,19,1.71,Istanbul,0.7,1.0,30,left,VfB Stuttgart,2025-06-30,2021-07-01,M-Soccermanagement,Nike,Turkey,,Attacking Midfield,1.59,28.9,0.7,True
+Laurin Ulrich,Laurin Ulrich,18,1.8,Heidenheim an der Brenz,0.5,0.5,36,right,VfB Stuttgart,2026-06-30,2022-07-01,Rummenigge Sport ...,Nike,Germany,,Attacking Midfield,0.59,40.9,1.0,False
+Silas,Silas,24,1.89,Kinshasa,10.0,25.0,14,right,VfB Stuttgart,2026-06-30,2019-08-13,M-Soccermanagement,Sin dato,DR Congo,,Right Winger,3.47,40.9,0.4,True
+Chris Führich,Chris Führich,25,1.81,Castrop-Rauxel,4.0,4.0,22,right,VfB Stuttgart,2025-06-30,2021-07-19,KL Sportsbase,Sin dato,Germany,,Right Winger,1.54,28.9,1.0,False
+Tanguy Coulibaly,Tanguy Coulibaly,22,1.78,Sèvres,2.0,5.0,7,left,VfB Stuttgart,2023-06-30,2019-07-02,Sin dato,Sin dato,France,Cote d'Ivoire,Right Winger,3.58,4.9,0.4,True
+Gil Dias,Gil Bastião Dias,26,1.86,Gafanha da Nazaré,2.0,4.0,31,left,VfB Stuttgart,2025-06-30,2023-01-30,Ulisses Santos - ...,Nike,Portugal,,Right Winger,0.0,28.9,0.5,True
+Serhou Guirassy,Serhou Yadaly Guirassy,27,1.87,Arles,10.0,15.0,9,right,VfB Stuttgart,2023-06-30,2022-09-01,Relatives,Sin dato,Guinea,France,Centre-Forward,0.42,4.9,0.667,True
+Tiago Tomás,Tiago Barreiros de Melo Tomás,20,1.8,Cascais,7.0,7.0,10,right,VfB Stuttgart,2023-06-30,2022-01-30,Proeleven S.A.,Sin dato,Portugal,,Centre-Forward,1.0,4.9,1.0,True
+Juan José Perea,Juan José Perea Mendoza,23,1.8,Bogotá,2.4,2.4,11,right,VfB Stuttgart,2026-06-30,2022-07-08,Konstantinos Farras,adidas,Colombia,,Centre-Forward,0.57,40.9,1.0,True
+Luca Pfeiffer,Luca Pfeiffer,26,1.96,Bad Mergentheim,2.0,2.8,20,right,VfB Stuttgart,2026-06-30,2022-08-02,Haspel ...,Sin dato,Germany,,Centre-Forward,0.5,40.9,0.714,False
+Thomas Kastanaras,Θωμάς Καστανάρας,20,1.86,Stuttgart,0.7,0.7,39,desconocido,VfB Stuttgart,2025-06-30,2022-07-01,Unique Sports Group,Puma,Germany,Greece,Centre-Forward,0.59,28.9,1.0,False
+Alou Kuol,Alou Kuol,21,1.81,Khartum,0.3,0.4,27,right,VfB Stuttgart,2025-06-30,2022-07-01,Sin dato,Sin dato,Australia,Southern Sudan,Centre-Forward,0.59,28.9,0.75,True
+Robin Zentner,Robin Zentner,28,1.95,Rüdesheim am Rhein,5.0,5.0,27,right,1.FSV Mainz 05,2025-06-30,2014-07-01,W&K Fairplay,adidas,Germany,,Goalkeeper,8.59,28.9,1.0,False
+Finn Dahmen,Finn Gilbert Dahmen,25,1.88,Wiesbaden,1.0,2.0,1,right,1.FSV Mainz 05,2023-06-30,2018-07-01,CN Sports,Sin dato,Germany,England,Goalkeeper,4.59,4.9,0.5,False
+Lasse Rieß,Lasse Finn Rieß,21,1.91,Nieder-Olm,0.2,0.2,32,right,1.FSV Mainz 05,2025-06-30,2021-07-01,ROOF Talents,Sin dato,Germany,,Goalkeeper,1.59,28.9,1.0,False
+Maxim Leitsch,Maxim Leitsch,24,1.89,Essen,3.5,5.0,5,left,1.FSV Mainz 05,2026-06-30,2022-07-01,Sports360 GmbH,adidas,Germany,,Centre-Back,0.59,40.9,0.7,False
+Andreas Hanche-Olsen,Andreas Schjølberg Hanche-Olsen,26,1.85,Bodø,3.5,4.0,25,right,1.FSV Mainz 05,2026-06-30,2023-01-13,Nordic Sky,Sin dato,Norway,,Centre-Back,0.05,40.9,0.875,True
+Stefan Bell,Stefan Bell,31,1.92,Andernach,2.5,6.0,16,right,1.FSV Mainz 05,2024-06-30,2010-07-01,Haspel ...,adidas,Germany,,Centre-Back,12.59,17.0,0.417,False
+Alexander Hack,Alexander Hack,29,1.93,Memmingen,2.5,3.0,42,left,1.FSV Mainz 05,2024-06-30,2015-11-30,PRO Profil GmbH,Sin dato,Germany,,Centre-Back,7.17,17.0,0.833,False
+Philipp Schulz,Philipp Schulz,17,1.88,Desconocido,0.3,0.3,45,right,1.FSV Mainz 05,2025-06-30,2022-07-01,Agent is known - Player under 18,Sin dato,Germany,,Centre-Back,0.59,28.9,1.0,False
+Anthony Caci,Anthony Caci,25,1.84,Forbach,8.5,8.5,19,right,1.FSV Mainz 05,2026-06-30,2022-07-01,W.Egal O.S.F.M.,Sin dato,France,,Left-Back,0.59,40.9,1.0,True
+Aarón Martín,Aarón Martín Caricol,26,1.8,Montmeló,7.0,20.0,3,left,1.FSV Mainz 05,2023-06-30,2019-07-01,BY AND FOR,Sin dato,Spain,,Left-Back,3.59,4.9,0.35,True
+Silvan Widmer,Silvan Widmer,30,1.83,Aarau,5.0,9.0,30,right,1.FSV Mainz 05,2026-06-30,2021-07-09,CAA Base Ltd,Sin dato,Switzerland,,Right-Back,1.56,40.9,0.556,True
+Danny da Costa,Danny Vieira da Costa,29,1.87,Neuss,2.0,15.0,21,right,1.FSV Mainz 05,2025-06-30,2022-07-01,Sports360 GmbH,Nike,Germany,Angola,Right-Back,0.59,28.9,0.133,False
+Anton Stach,Anton Stach,24,1.94,Buchholz in der Nordheide,15.0,15.0,6,both,1.FSV Mainz 05,2024-06-30,2021-07-31,ROOF,Sin dato,Germany,,Defensive Midfield,1.5,17.0,1.0,False
+Leandro Barreiro,Leandro Barreiro Martins,23,1.74,Erpeldingen,10.0,11.0,8,right,1.FSV Mainz 05,2024-06-30,2018-07-01,CAA Stellar,Sin dato,Luxembourg,Portugal,Central Midfield,4.59,17.0,0.909,True
+Dominik Kohr,Dominik Kohr,29,1.83,Trier,4.0,8.5,31,right,1.FSV Mainz 05,2026-06-30,2022-07-01,Sports360 GmbH,adidas,Germany,,Central Midfield,0.59,40.9,0.471,False
+Edimilson Fernandes,Edimilson Fernandes Ribeiro,27,1.9,Sion,3.0,8.0,20,right,1.FSV Mainz 05,2026-06-30,2019-07-01,IFM,Sin dato,Switzerland,Portugal,Central Midfield,3.59,40.9,0.375,True
+Aymen Barkok,أيمن بركوك,24,1.89,Frankfurt am Main,1.5,3.5,4,right,1.FSV Mainz 05,2025-06-30,2022-07-01,Sports eXcellence ...,Sin dato,Morocco,Germany,Central Midfield,0.59,28.9,0.429,False
+Eniss Shabani,Eniss Shabani,19,1.8,Gießen,0.2,0.2,41,right,1.FSV Mainz 05,2025-06-30,2022-07-01,ASBW Sport Marketing,Sin dato,Germany,Kosovo,Central Midfield,0.59,28.9,1.0,False
+Jae-sung Lee,이재성,30,1.8,Ulsan,4.0,4.0,7,left,1.FSV Mainz 05,2024-06-30,2021-07-08,Unique Sports Group,Sin dato,"Korea, South",,Attacking Midfield,1.57,17.0,1.0,True
+Delano Burgzorg,Delano Burgzorg,24,1.86,Amsterdam,2.0,2.0,37,right,1.FSV Mainz 05,2025-06-30,2022-07-01,PURE,Puma,Netherlands,Suriname,Left Winger,0.59,28.9,1.0,True
+Brajan Gruda,Brajan Gruda,18,1.78,Speyer,0.5,0.5,43,left,1.FSV Mainz 05,2026-06-30,2022-11-18,Robert Schneider,adidas,Germany,Albania,Right Winger,0.2,40.9,1.0,False
+Jonathan Burkardt,Jonathan Michael Burkardt,22,1.83,Darmstadt,12.0,17.0,29,right,1.FSV Mainz 05,2024-06-30,2018-07-01,PRO Profil GmbH,Sin dato,Germany,,Centre-Forward,4.59,17.0,0.706,False
+Ludovic Ajorque,Ludovic Ajorque,29,1.96,Saint-Denis,9.0,16.0,17,left,1.FSV Mainz 05,2026-06-30,2023-01-24,Léandre Chouya,Sin dato,France,Réunion,Centre-Forward,0.02,40.9,0.562,True
+Marcus Ingvartsen,Marcus Højriis Ingvartsen,27,1.87,Farum,4.5,4.5,11,left,1.FSV Mainz 05,2025-06-30,2022-07-01,People In Sport,Sin dato,Denmark,,Centre-Forward,0.59,28.9,1.0,True
+Karim Onisiwo,Karim Onisiwo,31,1.88,Wien,3.5,4.5,9,right,1.FSV Mainz 05,2024-06-30,2016-01-05,ROOF,Sin dato,Austria,,Centre-Forward,7.07,17.0,0.778,True
+Nelson Weiper,Nelson Felix Patrick Weiper,18,1.92,Mainz,2.5,2.5,44,right,1.FSV Mainz 05,2025-06-30,2022-07-01,ASBW Sport Marketing,Sin dato,Germany,Albania,Centre-Forward,0.59,28.9,1.0,False
+Marlon Mustapha,Suliman-Marlon Mustapha,21,1.85,Wien,1.0,1.0,36,right,1.FSV Mainz 05,2024-06-30,2020-07-01,MD Sports,Puma,Austria,,Centre-Forward,2.58,17.0,1.0,True
+Marvin Schwäbe,Marvin Schwäbe,28,1.9,Dieburg,5.0,5.0,20,right,1.FC Köln,2024-06-30,2021-07-01,CN Sports,adidas,Germany,,Goalkeeper,1.59,17.0,1.0,False
+Timo Horn,Timo Horn,29,1.92,Köln,1.5,12.0,1,left,1.FC Köln,2023-06-30,2011-07-01,Sports360 GmbH,Puma,Germany,,Goalkeeper,11.59,4.9,0.125,False
+Julian Roloff,Julian Roloff,22,1.92,Grevenbroich,0.1,0.1,1,right,1.FC Köln II,2024-06-30,2023-01-15,DC International ...,Stanno,Germany,,Goalkeeper,0.04,17.0,1.0,False
+Matthias Köbbing,Matthias Köbbing,25,1.96,Koblenz,0.025,0.1,44,both,1.FC Köln,2025-06-30,2022-03-08,Haspel ...,Sin dato,Germany,,Goalkeeper,0.9,28.9,0.25,False
+Timo Hübers,Timo Bernd Hübers,26,1.9,Hildesheim,7.5,7.5,4,right,1.FC Köln,2024-06-30,2021-07-01,Timo Hübers,Sin dato,Germany,,Centre-Back,1.59,17.0,1.0,False
+Luca Kilian,Luca Jannis Kilian,23,1.92,Witten,4.5,4.5,15,right,1.FC Köln,2025-06-30,2022-07-01,LK Management,Sin dato,Germany,,Centre-Back,0.59,28.9,1.0,False
+Julian Chabot,Julian Jeffrey Gaston Chabot,25,1.95,Hanau,3.5,3.5,24,left,1.FC Köln,2023-06-30,2022-01-26,PRO Profil GmbH,Sin dato,Germany,France,Centre-Back,1.01,4.9,1.0,False
+Nikola Soldo,Nikola Soldo,22,1.89,Stuttgart,1.5,1.8,5,right,1.FC Köln,2025-06-30,2022-09-01,P&P Sport ...,Sin dato,Croatia,,Centre-Back,0.42,28.9,0.833,True
+Rijad Smajic,Rijad Smajic,19,1.9,Köln,0.2,0.2,19,desconocido,1.FC Köln II,2025-06-30,2022-01-01,OLP Sports,Sin dato,Bosnia-Herzegovina,Germany,Centre-Back,1.08,28.9,1.0,False
+Elias Bakatukanda,Elias-Geoffrey Bakatukanda,19,1.93,Köln,,,5,both,1.FC Köln U19,2026-06-30,2021-07-01,FM Worldsport,Sin dato,Germany,DR Congo,Centre-Back,1.59,40.9,,False
+Jonas Hector,Jonas Hector,32,1.85,Saarbrücken,3.5,20.0,14,left,1.FC Köln,2023-06-30,2012-07-01,act SPORTS GROUP,adidas,Germany,,Left-Back,10.58,4.9,0.175,False
+Kristian Pedersen,Kristian Majdahl Pedersen,28,1.89,Ringsted,1.5,5.0,3,left,1.FC Köln,2024-06-30,2022-07-01,Boutique Transfers,Sin dato,Denmark,,Left-Back,0.59,17.0,0.3,True
+Benno Schmitz,Benno Schmitz,28,1.82,München,3.0,3.0,2,right,1.FC Köln,2024-06-30,2018-07-01,Kögl & Partner GmbH,Sin dato,Germany,,Right-Back,4.59,17.0,1.0,False
+Ellyes Skhiri,إلياس صخيري,28,1.85,Lunel,13.0,13.0,28,right,1.FC Köln,2023-06-30,2019-07-29,CAA Stellar,Sin dato,Tunisia,France,Defensive Midfield,3.51,4.9,1.0,True
+Dejan Ljubicic,Dejan Ljubicic,25,1.87,Wien,10.0,10.0,7,right,1.FC Köln,2025-06-30,2021-07-01,Dirk Hebel,Sin dato,Austria,,Defensive Midfield,1.59,28.9,1.0,True
+Eric Martel,Eric Martel,21,1.88,Straubing,6.5,6.5,6,right,1.FC Köln,2026-06-30,2022-07-01,NGM SPORTS,Sin dato,Germany,,Defensive Midfield,0.59,40.9,1.0,False
+Georg Strauch,Georg Strauch,22,1.77,Bonn,0.2,0.2,17,right,1.FC Köln II,2024-06-30,2020-07-01,Teamgeist ...,Sin dato,Germany,,Defensive Midfield,2.58,17.0,1.0,False
+Denis Huseinbasic,Denis Huseinbašić,21,1.84,Erbach (Odenwald),5.0,5.0,8,right,1.FC Köln,2025-06-30,2022-07-01,ProfiSports Prskalo,Puma,Germany,Bosnia-Herzegovina,Central Midfield,0.59,28.9,1.0,False
+Mathias Olesen,Mathias Flaga Olesen,22,1.88,Kopenhagen,1.2,1.2,47,both,1.FC Köln,2025-06-30,2022-02-04,PESM,Sin dato,Luxembourg,Denmark,Central Midfield,0.99,28.9,1.0,True
+Joshua Schwirten,Joshua Schwirten,21,1.82,Bergisch Gladbach,0.2,0.2,10,both,1.FC Köln II,2023-06-30,2021-07-01,CS,Sin dato,Germany,,Central Midfield,1.59,4.9,1.0,False
+Kingsley Schindler,Kingsley Schindler,29,1.83,Hamburg,1.0,3.0,17,right,1.FC Köln,2023-06-30,2019-07-01,11WINS,Sin dato,Ghana,Germany,Right Midfield,3.59,4.9,0.333,False
+Florian Kainz,Florian Kainz,30,1.76,Graz,4.0,4.5,11,both,1.FC Köln,2025-06-30,2019-01-18,YOU FIRST,Sin dato,Austria,,Left Winger,4.04,28.9,0.889,True
+Jan Thielmann,Jan Uwe Thielmann,20,1.78,Föhren,7.5,9.0,29,right,1.FC Köln,2024-06-30,2020-01-17,Relatives,Sin dato,Germany,,Right Winger,3.04,17.0,0.833,False
+Linton Maina,Linton Maina,23,1.8,Berlin,4.5,9.0,37,right,1.FC Köln,2025-06-30,2022-07-01,ROOF,Sin dato,Germany,Kenya,Right Winger,0.59,28.9,0.5,False
+Dimitrios Limnios,Δημήτριος Λημνιός,24,1.78,Volos,2.0,4.5,19,right,1.FC Köln,2024-06-30,2020-09-21,LIAN Sports Group,Sin dato,Greece,Brazil,Right Winger,2.36,17.0,0.444,True
+Steffen Tigges,Steffen Tigges,24,1.94,Osnabrück,3.5,3.5,21,left,1.FC Köln,2026-06-30,2022-07-01,GOOD ADVICE Sports ...,adidas,Germany,,Centre-Forward,0.59,40.9,1.0,False
+Mark Uth,Mark-Alexander Uth,31,1.85,Köln,3.0,23.0,13,left,1.FC Köln,2025-06-30,2021-07-01,Sports360 GmbH,Sin dato,Germany,,Centre-Forward,1.59,28.9,0.13,False
+Sargis Adamyan,Սարգիս Ադամյան,29,1.84,Yerevan,2.0,5.0,23,right,1.FC Köln,2026-06-30,2022-07-05,Karl M. Herzog ...,Sin dato,Armenia,,Centre-Forward,0.57,40.9,0.4,True
+Tim Lemperle,Tim Lemperle,21,1.89,Frankfurt am Main,2.0,2.0,25,right,1.FC Köln,2025-06-30,2020-07-01,ROGON,Nike,Germany,,Centre-Forward,2.58,28.9,1.0,False
+Davie Selke,Davie Selke,28,1.95,Schorndorf,1.8,20.0,27,right,1.FC Köln,2024-06-30,2023-01-02,Sports eXcellence ...,Puma,Germany,,Centre-Forward,0.08,17.0,0.09,False
+Sebastian Andersson,Martin Sebastian Andersson,31,1.9,Ängelholm,1.0,7.0,9,right,1.FC Köln,2023-06-30,2020-09-15,People In Sport,Sin dato,Sweden,,Centre-Forward,2.38,4.9,0.143,True
+Florian Dietz,Florian Dietz,24,1.9,Bad Neustadt an der Saale,1.0,1.0,33,right,1.FC Köln,2025-06-30,2022-07-01,ROOF,Sin dato,Germany,,Centre-Forward,0.59,28.9,1.0,False
+Maximilian Schmid,Maximilian Schmid,20,1.84,Hanau,0.2,0.2,9,right,1.FC Köln II,2024-06-30,2022-07-01,ROGON U23,Nike,Germany,,Centre-Forward,0.59,17.0,1.0,False
+Oliver Christensen,Oliver Christensen,24,1.9,Kerteminde,4.5,4.5,1,right,Hertha BSC,2026-06-30,2021-08-26,Boutique Transfers,Sin dato,Denmark,,Goalkeeper,1.43,40.9,1.0,True
+Tjark Ernst,Tjark Ernst,20,1.93,Stuttgart,0.4,0.4,12,both,Hertha BSC,2026-06-30,2022-09-01,BMS Sportconsulting ...,Sin dato,Germany,,Goalkeeper,0.42,40.9,1.0,False
+Rune Jarstein,Rune Almenning Jarstein,38,1.92,Porsgrunn,0.3,2.5,22,right,Hertha BSC,2023-06-30,2014-01-01,Golden Patch ...,Sin dato,Norway,,Goalkeeper,9.08,4.9,0.12,True
+Marc Oliver Kempf,Marc Oliver Kempf,28,1.86,Lich,4.5,8.0,20,left,Hertha BSC,2026-06-30,2022-01-25,Sports360 GmbH,Sin dato,Germany,,Centre-Back,1.02,40.9,0.562,False
+Márton Dárdai,Márton Dárdai,21,1.88,Berlin,4.0,6.0,31,left,Hertha BSC,2025-06-30,2020-07-01,PRO Profil GmbH,Nike,Germany,Hungary,Centre-Back,2.58,28.9,0.667,False
+Agustín Rogel,Agustín Maximiliano Rogel Paita,25,1.91,Montevideo,3.0,4.5,3,right,Hertha BSC,2026-06-30,2022-08-31,Ariel Krasouski,Sin dato,Uruguay,Italy,Centre-Back,0.42,40.9,0.667,True
+Filip Uremovic,Filip Uremović,26,1.84,Požega,2.0,7.0,5,right,Hertha BSC,2026-06-30,2022-07-01,Ivan Bosnjak,adidas,Croatia,,Centre-Back,0.59,40.9,0.286,True
+Maximilian Mittelstädt,Maximilian Mittelstädt,26,1.8,Berlin,2.0,14.0,17,left,Hertha BSC,2027-06-30,2015-08-19,Sports360 GmbH,Nike,Germany,,Left-Back,7.45,52.9,0.143,False
+Marvin Plattenhardt,Marvin Plattenhardt,31,1.81,Filderstadt,2.0,17.0,21,left,Hertha BSC,2023-06-30,2014-07-01,Briem Soccer ...,Nike,Germany,,Left-Back,8.59,4.9,0.118,False
+Lukas Ullrich,Lukas Ullrich,19,1.8,Berlin,0.75,0.75,26,left,Hertha BSC II,2023-06-30,2022-07-01,SEG,Puma,Germany,,Left-Back,0.59,4.9,1.0,False
+Jonjoe Kenny,Jonjoe Kenny,26,1.76,Liverpool,4.0,12.0,16,right,Hertha BSC,2025-06-30,2022-07-01,11WINS,Sin dato,England,,Right-Back,0.59,28.9,0.333,True
+Peter Pekarik,Peter Pekarík,36,1.77,Žilina,0.5,3.5,2,right,Hertha BSC,2023-06-30,2012-08-31,ROGON,Sin dato,Slovakia,,Right-Back,10.42,4.9,0.143,True
+Julian Eitschberger,Julian Eitschberger,19,1.79,Hohen Neuendorf,0.35,0.35,42,right,Hertha BSC,2026-06-30,2022-07-01,B360 Sports,Sin dato,Germany,,Right-Back,0.59,40.9,1.0,False
+Lucas Tousart,Lucas Tousart,26,1.85,Arras,11.0,25.0,29,right,Hertha BSC,2025-06-30,2020-01-27,Hexagon,Sin dato,France,,Defensive Midfield,3.01,28.9,0.44,True
+Ivan Sunjic,Ivan Šunjić,26,1.85,Zenica,4.0,6.0,34,right,Hertha BSC,2023-06-30,2022-07-05,Soccertalk GmbH,Sin dato,Croatia,,Defensive Midfield,0.57,4.9,0.667,True
+Tolga Cigerci,Tolga Ciğerci,31,1.85,Nordenham,1.5,4.5,6,right,Hertha BSC,2024-06-30,2023-01-31,ROGON,Sin dato,Turkey,Germany,Defensive Midfield,0.0,17.0,0.333,False
+Suat Serdar,Suat Serdar,26,1.84,Bingen,6.5,25.0,8,right,Hertha BSC,2026-06-30,2021-07-01,Sports360 GmbH,Sin dato,Germany,Turkey,Central Midfield,1.59,40.9,0.26,False
+Jean-Paul Boëtius,Jean-Paul Patrick Boëtius,29,1.78,Rotterdam,2.0,6.0,10,right,Hertha BSC,2025-06-30,2022-08-08,CAA Stellar,Sin dato,Netherlands,Suriname,Attacking Midfield,0.48,28.9,0.333,True
+Kevin-Prince Boateng,Kevin-Prince Boateng,36,1.86,Berlin,0.7,23.0,27,right,Hertha BSC,2023-06-30,2021-07-01,Excellence Sport,Puma,Ghana,Germany,Attacking Midfield,1.59,4.9,0.03,False
+Chidera Ejuke,Chidera Ejuke,25,1.76,Zaria,7.5,9.0,40,right,Hertha BSC,2023-06-30,2022-07-13,Aneke/PMG,Nike,Nigeria,,Left Winger,0.55,4.9,0.833,True
+Dodi Lukébakio,Dodi Lukébakio Ngandoli,25,1.87,Brussels,12.0,21.0,14,left,Hertha BSC,2024-06-30,2019-08-01,BoostMySport,Nike,Belgium,DR Congo,Right Winger,3.5,17.0,0.571,True
+Marco Richter,Marco Richter,25,1.76,Friedberg,6.0,10.0,23,right,Hertha BSC,2025-06-30,2021-08-09,Sports360 GmbH,Nike,Germany,,Right Winger,1.48,28.9,0.6,False
+Kelian Nsona,Kelian Nsona Wa Saka,21,1.89,Ivry-sur-Seine,1.2,1.2,28,right,Hertha BSC,2026-06-30,2022-01-31,ROGON,Sin dato,France,DR Congo,Right Winger,1.0,40.9,1.0,True
+Jessic Ngankam,Jessic Gaïtan Ngankam,22,1.84,Berlin,3.5,3.5,24,right,Hertha BSC,2025-06-30,2022-07-02,Sports360 GmbH,Sin dato,Germany,Cameroon,Centre-Forward,0.58,28.9,1.0,False
+Wilfried Kanga,Wilfried Kanga Aka,25,1.89,Montreuil-sous-Bois,3.0,4.0,18,right,Hertha BSC,2026-06-30,2022-07-30,Lasana KOITA,Sin dato,Cote d'Ivoire,France,Centre-Forward,0.51,40.9,0.75,True
+Florian Niederlechner,Florian Niederlechner,32,1.87,Ebersberg,2.2,10.0,7,right,Hertha BSC,2025-06-30,2023-01-18,Haspel ...,Sin dato,Germany,,Centre-Forward,0.04,28.9,0.22,False
+Stevan Jovetic,Cтeвaн Joвeтић,33,1.83,Titograd,2.0,30.0,19,right,Hertha BSC,2023-06-30,2021-07-27,LIAN Sports Group,Sin dato,Montenegro,Serbia,Centre-Forward,1.51,4.9,0.067,True
+Derry Scherhant,Derry Lionel Scherhant,20,1.85,Berlin,0.7,0.7,39,right,Hertha BSC,2025-06-30,2022-07-01,Sports eXcellence ...,Sin dato,Germany,,Centre-Forward,0.59,28.9,1.0,False
+Ibrahim Maza,Ibrahim Maza,17,1.77,Berlin,0.25,0.25,10,right,Hertha BSC U19,2026-06-30,2022-07-01,Agent is known - Player under 18,Sin dato,Germany,Algeria,Centre-Forward,0.59,40.9,1.0,False
+Jiri Pavlenka,Jiří Pavlenka,31,1.96,Hlučín,3.0,12.0,1,right,Werder Bremen,2025-06-30,2017-07-01,SPORT INVEST,Sin dato,Czech Republic,,Goalkeeper,5.59,28.9,0.25,True
+Michael Zetterer,Michael Zetterer,27,1.87,München,0.5,0.8,30,both,Werder Bremen,,2015-01-27,EMG Mundial,Sin dato,Germany,,Goalkeeper,8.01,,0.625,False
+Mio Backhaus,Mio Backhaus,19,1.94,Mönchengladbach,0.3,0.3,1,right,W. Bremen U19,,2021-07-01,feel soccer GmbH,Sin dato,Germany,,Goalkeeper,1.59,,1.0,False
+Dudu,Dudu,24,1.96,Duisburg,0.2,0.3,38,right,Werder Bremen,2024-06-30,2020-07-01,DC International ...,Puma,Germany,Brazil,Goalkeeper,2.58,17.0,0.667,False
+Louis Lord,Louis Lord,19,1.9,Vechta,0.15,0.15,1,desconocido,W. Bremen II,,2021-07-01,CAA Stellar,Sin dato,Germany,,Goalkeeper,1.59,,1.0,False
+Marco Friedl,Marco Friedl,25,1.87,Kirchbichl,6.5,7.5,32,left,Werder Bremen,2026-06-30,2019-07-01,YOU FIRST,Sin dato,Austria,,Centre-Back,3.59,40.9,0.867,True
+Amos Pieper,Amos Pieper,25,1.92,Lüdinghausen,6.0,7.0,5,right,Werder Bremen,2026-06-30,2022-07-01,Sports360 GmbH,Sin dato,Germany,,Centre-Back,0.59,40.9,0.857,False
+Niklas Stark,Niklas Stark,28,1.9,Neustadt an der Aisch,5.5,20.0,4,right,Werder Bremen,2026-06-30,2022-07-01,Sports360 GmbH,adidas,Germany,,Centre-Back,0.59,40.9,0.275,False
+Milos Veljkovic,Милош Вељковић,27,1.88,Basel,5.0,12.0,13,right,Werder Bremen,2025-06-30,2016-02-01,LIAN Sports Group,Sin dato,Serbia,Switzerland,Centre-Back,7.0,28.9,0.417,True
+Fabio Chiarodia,Fabio Cristian Chiarodia,17,1.86,Oldenburg,1.0,1.0,39,left,Werder Bremen,2024-06-30,2021-10-07,Sin dato,Sin dato,Italy,Germany,Centre-Back,1.32,17.0,1.0,False
+Lee Buchanan,Lee David Buchanan,22,1.79,Mansfield,3.5,3.5,26,left,Werder Bremen,2026-06-30,2022-07-04,Quantum Sport,Sin dato,England,,Left-Back,0.58,40.9,1.0,True
+Anthony Jung,Anthony Jung,31,1.86,Villajoyosa,1.5,1.5,3,left,Werder Bremen,2024-06-30,2021-07-01,CAA Stellar,Sin dato,Germany,Spain,Left-Back,1.59,17.0,1.0,False
+Mitchell Weiser,Mitchell-Elijah Weiser,29,1.77,Troisdorf,5.5,14.0,8,right,Werder Bremen,2024-06-30,2022-07-15,ROOF,Sin dato,Germany,Algeria,Right-Back,0.55,17.0,0.393,False
+Felix Agu,Felix Agu,23,1.8,Osnabrück,1.0,2.5,27,right,Werder Bremen,2024-06-30,2020-07-01,TDS SPORTS,Sin dato,Germany,Nigeria,Right-Back,2.58,17.0,0.4,False
+Ilia Gruev,Илия Илиев Груев,23,1.85,Sofia,3.0,3.0,28,left,Werder Bremen,2025-06-30,2019-07-01,feel soccer GmbH,Sin dato,Bulgaria,Germany,Defensive Midfield,3.59,28.9,1.0,False
+Christian Groß,Christian Groß,34,1.82,Bremen,0.5,0.5,36,both,Werder Bremen,2024-06-30,2020-08-01,DLT Sports Group,Sin dato,Germany,,Defensive Midfield,2.5,17.0,1.0,False
+Dikeni Salifou,Dikeni-Rafid Salifou,19,1.91,München,0.2,0.2,19,right,Werder Bremen,,2022-07-01,Karl M. Herzog ...,Sin dato,Togo,Germany,Defensive Midfield,0.59,,1.0,False
+Jens Stage,Jens Dalsgaard Stage,26,1.87,Højbjerg,3.5,4.0,6,right,Werder Bremen,2026-06-30,2022-07-01,CMA Group,Puma,Denmark,,Central Midfield,0.59,40.9,0.875,True
+Jean Manuel Mbom,Jean Manuel Mbom,23,1.85,Göttingen,1.0,3.0,34,right,Werder Bremen,,2018-07-01,ROOF,adidas,Germany,Cameroon,Central Midfield,4.59,,0.333,False
+Romano Schmid,Romano Schmid,23,1.68,Graz,4.5,5.0,20,right,Werder Bremen,2025-06-30,2019-01-03,YOU FIRST,adidas,Austria,,Attacking Midfield,4.08,28.9,0.9,True
+Leonardo Bittencourt,Leonardo Jesus Loureiro Bittencourt,29,1.71,Leipzig,3.5,7.0,10,right,Werder Bremen,,2020-07-15,feel soccer GmbH,adidas,Germany,Brazil,Attacking Midfield,2.55,,0.5,False
+Niklas Schmidt,Niklas Uwe Schmidt,25,1.84,Kassel,2.5,2.5,22,both,Werder Bremen,2025-06-30,2017-07-01,SEG,Nike,Germany,,Attacking Midfield,5.59,28.9,1.0,False
+Maximilian Philipp,Maximilian Marcus Philipp,29,1.83,Berlin,2.0,20.0,17,right,Werder Bremen,2023-06-30,2023-01-30,Unique Sports Group,Sin dato,Germany,,Second Striker,0.0,4.9,0.1,False
+Niclas Füllkrug,Niclas Füllkrug,30,1.89,Hannover,13.0,15.0,11,right,Werder Bremen,2025-06-30,2019-07-01,ROOF,Sin dato,Germany,,Centre-Forward,3.59,28.9,0.867,False
+Marvin Ducksch,Marvin Ducksch,29,1.88,Dortmund,6.5,6.5,7,right,Werder Bremen,2024-06-30,2021-08-25,EMG Mundial,Sin dato,Germany,,Centre-Forward,1.43,17.0,1.0,False
+Eren Dinkci,Eren Sami Dinkçi,21,1.88,Bremen,0.7,0.7,21,right,Werder Bremen,2025-06-30,2021-01-01,EMG Mundial,Sin dato,Germany,Turkey,Centre-Forward,2.08,28.9,1.0,False
+Alexander Schwolow,Alexander Schwolow,30,1.9,Wiesbaden,0.9,9.0,13,right,FC Schalke 04,2023-06-30,2022-07-01,feel soccer GmbH,Sin dato,Germany,,Goalkeeper,0.59,4.9,0.1,False
+Ralf Fährmann,Ralf Sebastian Fährmann,34,1.97,Karl-Marx-Stadt,0.4,13.0,1,right,FC Schalke 04,2025-06-30,2011-07-01,Siebert & Backs,adidas,Germany,,Goalkeeper,11.59,28.9,0.031,False
+Justin Heekeren,Justin Heekeren,22,1.96,Veen,0.25,0.25,28,both,FC Schalke 04,2025-06-30,2022-07-01,ROYAL,Sin dato,Germany,,Goalkeeper,0.59,28.9,1.0,False
+Michael Langer,Michael Langer,38,1.95,Bregenz,0.05,0.75,34,right,FC Schalke 04,2023-06-30,2017-08-04,PESM,Sin dato,Austria,,Goalkeeper,5.49,4.9,0.067,True
+Moritz Jenz,Moritz Jenz,24,1.9,Berlin,5.5,5.5,25,right,FC Schalke 04,2023-06-30,2023-01-26,Sports360 GmbH,Sin dato,Germany,,Centre-Back,0.01,4.9,1.0,False
+Sepp van den Berg,Sepp van den Berg,21,1.92,Zwolle,5.0,5.0,5,right,FC Schalke 04,2023-06-30,2022-08-30,Key United,Sin dato,Netherlands,,Centre-Back,0.42,4.9,1.0,True
+Leo Greiml,Leo Greiml,21,1.87,Horn,1.5,2.5,3,right,FC Schalke 04,2025-06-30,2022-07-01,YOU FIRST,Sin dato,Austria,,Centre-Back,0.59,28.9,0.6,True
+Maya Yoshida,吉田 麻也,34,1.89,"Nagasaki, Nagasaki",1.5,7.0,4,right,FC Schalke 04,2023-06-30,2022-07-05,CAA Base Ltd,Mizuno,Japan,,Centre-Back,0.57,4.9,0.214,True
+Marcin Kaminski,Marcin Kamiński,31,1.92,Konin,1.0,3.5,35,left,FC Schalke 04,2023-06-30,2021-07-01,Wojciech Zlobicki,Sin dato,Poland,,Centre-Back,1.59,4.9,0.286,True
+Henning Matriciani,Henning Matriciani,23,1.87,Lippstadt,1.0,1.0,41,right,FC Schalke 04,2024-06-30,2021-09-28,TPWE GmbH,adidas,Germany,,Centre-Back,1.34,17.0,1.0,False
+Timothée Kolodziejczak,Timothée Christian Kolodziejczak,31,1.83,Avion,0.7,7.0,15,left,FC Schalke 04,2023-06-30,2022-10-21,Sin dato,Sin dato,France,Poland,Centre-Back,0.28,4.9,0.1,True
+Ibrahima Cissé,Ibrahima Cissé,22,1.96,Dreux,0.2,0.2,22,right,FC Schalke 04,2026-06-30,2022-07-01,Sin dato,Sin dato,Mali,France,Centre-Back,0.59,40.9,1.0,True
+Thomas Ouwejan,Thomas Ouwejan,26,1.83,Alkmaar,2.5,3.0,2,left,FC Schalke 04,2024-06-30,2022-07-01,CAA Stellar,Sin dato,Netherlands,,Left-Back,0.59,17.0,0.833,True
+Jere Uronen,Jere Juhani Uronen,28,1.77,Turku,1.0,3.5,18,left,FC Schalke 04,2023-06-30,2023-01-07,NGA Sport,Sin dato,Finland,,Left-Back,0.07,4.9,0.286,True
+Cédric Brunner,Cédric Brunner,29,1.8,Zollikon,2.5,3.2,27,right,FC Schalke 04,2024-06-30,2022-07-07,ROOF,Nike,Switzerland,,Right-Back,0.57,17.0,0.781,True
+Mehmet Aydin,Mehmet Can Aydin,21,1.8,Würselen,2.0,2.0,23,right,FC Schalke 04,2025-06-30,2021-07-01,KIN Partners,Sin dato,Turkey,Germany,Right-Back,1.59,28.9,1.0,False
+Alex Kral,Alex Král,24,1.86,Košice,5.5,10.0,30,right,FC Schalke 04,2023-06-30,2022-07-14,K2K Sports ...,Nike,Czech Republic,Slovakia,Defensive Midfield,0.55,4.9,0.55,True
+Éder Balanta,Éder Fabián Álvarez Balanta,30,1.8,Bogotá,3.0,6.5,33,left,FC Schalke 04,2023-06-30,2023-01-31,no agent,Sin dato,Colombia,,Defensive Midfield,0.0,4.9,0.462,True
+Niklas Tauer,Niklas Tauer,22,1.83,Mainz,1.5,1.5,21,right,FC Schalke 04,2024-06-30,2023-01-01,PRO Profil GmbH,adidas,Germany,,Defensive Midfield,0.08,17.0,1.0,False
+Tom Krauß,Tom Krauß,21,1.82,Leipzig,6.0,6.0,6,right,FC Schalke 04,2023-06-30,2022-07-01,ROOF,adidas,Germany,,Central Midfield,0.59,4.9,1.0,False
+Danny Latza,Danny Latza,33,1.79,Gelsenkirchen,0.6,5.0,8,right,FC Schalke 04,2024-06-30,2021-07-01,feel soccer GmbH,Sin dato,Germany,,Central Midfield,1.59,17.0,0.12,False
+Soichiro Kozuki,上月 壮一郎,22,1.8,"Uji, Kyoto",0.6,0.6,38,right,FC Schalke 04,2025-06-30,2023-01-01,PRO Profil GmbH,Sin dato,Japan,,Right Midfield,0.08,28.9,1.0,True
+Tobias Mohr,Tobias Mohr,27,1.83,Aachen,1.8,1.8,29,left,FC Schalke 04,2025-06-30,2022-07-01,KL Sportsbase,Sin dato,Germany,,Left Midfield,0.59,28.9,1.0,False
+Rodrigo Zalazar,Rodrigo Zalazar Martínez,23,1.78,Albacete,3.5,3.5,10,right,FC Schalke 04,2026-06-30,2022-07-01,CAA Stellar,Sin dato,Uruguay,Spain,Attacking Midfield,0.59,40.9,1.0,True
+Dominick Drexler,Dominick Drexler,32,1.83,Bonn,0.9,4.0,24,right,FC Schalke 04,2024-06-30,2021-07-21,11WINS,Sin dato,Germany,,Attacking Midfield,1.53,17.0,0.225,False
+Marius Bülter,Marius Bülter,30,1.88,Ibbenbüren,2.5,3.0,11,right,FC Schalke 04,2024-06-30,2021-07-01,TPWE GmbH,adidas,Germany,,Left Winger,1.59,17.0,0.833,False
+Tim Skarke,Tim Skarke,26,1.81,Heidenheim an der Brenz,1.0,1.0,20,right,FC Schalke 04,2023-06-30,2023-01-23,Unique Sports Group,Sin dato,Germany,,Right Winger,0.02,4.9,1.0,False
+Michael Frey,Michael Frey,28,1.88,Münsingen,3.0,5.0,26,right,FC Schalke 04,2023-06-30,2023-01-20,Soccer Mondial AG,Puma,Switzerland,,Centre-Forward,0.03,4.9,0.6,True
+Sebastian Polter,Sebastian Polter,32,1.92,Wilhelmshaven,1.7,2.25,40,right,FC Schalke 04,2025-06-30,2022-07-01,PRO Profil GmbH,Sin dato,Germany,,Centre-Forward,0.59,28.9,0.756,False
+Kenan Karaman,Kenan Karaman,29,1.89,Stuttgart,1.4,3.5,19,right,FC Schalke 04,2025-06-30,2022-09-01,EMG Mundial,adidas,Turkey,Germany,Centre-Forward,0.42,28.9,0.4,False
+Simon Terodde,Simon Terodde,35,1.92,Bocholt,1.0,4.0,9,right,FC Schalke 04,2023-06-30,2021-07-01,Sports360 GmbH,Puma,Germany,,Centre-Forward,1.59,4.9,0.25,False
+Manuel Riemann,Manuel Riemann-Lorenzen,34,1.86,Mühldorf am Inn,1.2,1.2,1,right,VfL Bochum,2025-06-30,2015-07-01,ROOF,Sin dato,Germany,,Goalkeeper,7.59,28.9,1.0,False
+Marko Johansson,Marko Johansson,24,1.94,Malmö,0.5,0.9,26,right,VfL Bochum,2023-06-30,2022-09-01,BMS Sportconsulting ...,Sin dato,Sweden,Serbia,Goalkeeper,0.42,4.9,0.556,True
+Michael Esser,Michael Esser,35,1.98,Castrop-Rauxel,0.4,2.0,21,right,VfL Bochum,2024-06-30,2021-07-01,Robert Schneider,Sin dato,Germany,,Goalkeeper,1.59,17.0,0.2,False
+Paul Grave,Paul Grave,22,1.93,Borken,0.1,0.1,34,right,VfL Bochum,,2019-03-02,FG Sports GmbH,Sin dato,Germany,,Goalkeeper,3.92,,1.0,False
+Erhan Masovic,Ерхан Машовић,24,1.89,Novi Pazar,5.0,5.0,4,both,VfL Bochum,2025-06-30,2020-10-05,Relatives,Sin dato,Serbia,,Centre-Back,2.32,28.9,1.0,True
+Ivan Ordets,Ордець Іван Миколайович,30,1.95,"Blyzhnye, Donetsk Oblast",3.5,5.0,20,right,VfL Bochum,2023-06-30,2022-07-10,Murza Eduard,Sin dato,Ukraine,,Centre-Back,0.56,4.9,0.7,True
+Keven Schlotterbeck,Keven Schlotterbeck,26,1.89,Weinstadt,3.0,7.5,31,left,VfL Bochum,2023-06-30,2023-01-02,Robert Schneider,Sin dato,Germany,,Centre-Back,0.08,4.9,0.4,False
+Dominique Heintz,Dominique Heintz,29,1.88,Neustadt an der Weinstraße,1.5,10.0,30,left,VfL Bochum,2023-06-30,2022-08-11,Sports360 GmbH,Sin dato,Germany,,Centre-Back,0.47,4.9,0.15,False
+Vasilios Lampropoulos,Βασίλειος Λαμπρόπουλος,33,1.85,Pyrgos,0.5,1.0,24,right,VfL Bochum,2023-06-30,2020-08-14,WoS,Sin dato,Greece,,Centre-Back,2.46,4.9,0.5,True
+Mohammed Tolba,محمد طلبه,18,1.85,Essen,0.2,0.2,25,right,VfL Bochum,2025-06-30,2022-07-01,Wasserman,Sin dato,Germany,Egypt,Centre-Back,0.59,28.9,1.0,False
+Danilo Soares,Danilo Teodoro Soares,31,1.7,Belo Horizonte,2.2,2.2,3,left,VfL Bochum,2024-06-30,2017-07-01,TDL Sports ...,Sin dato,Brazil,,Left-Back,5.59,17.0,1.0,True
+Konstantinos Stafylidis,Κωνσταντίνος Σταφυλίδης,29,1.78,Thessaloniki,1.8,4.5,16,left,VfL Bochum,2023-06-30,2022-07-06,ROGON,Sin dato,Greece,,Left-Back,0.57,4.9,0.4,True
+Jordi Osei-Tutu,Jordi Martin Emmanuel Osei-Tutu,24,1.76,Slough,1.5,1.5,18,right,VfL Bochum,2025-06-30,2022-07-01,Unique Sports Group,Sin dato,England,Ghana,Right-Back,0.59,28.9,1.0,True
+Saidy Janko,Saidy Janko,27,1.81,Zürich,1.0,3.0,23,right,VfL Bochum,2023-06-30,2022-07-01,Signature - ISCM AG,Sin dato,The Gambia,Switzerland,Right-Back,0.59,4.9,0.333,True
+Cristian Gamboa,Cristian Esteban Gamboa Luna,33,1.75,Liberia,0.7,2.0,2,right,VfL Bochum,2024-06-30,2019-08-27,Wasserman,Sin dato,Costa Rica,,Right-Back,3.43,17.0,0.35,True
+Jacek Goralski,Jacek Góralski,30,1.72,Bydgoszcz,1.0,3.0,5,right,VfL Bochum,2024-06-30,2022-07-01,UNIDOS,Sin dato,Poland,,Defensive Midfield,0.59,17.0,0.333,True
+Anthony Losilla,Anthony Losilla,37,1.85,Firminy,0.5,0.9,8,right,VfL Bochum,2024-06-30,2014-07-01,Soccertalk GmbH,Sin dato,France,,Defensive Midfield,8.59,17.0,0.556,True
+Patrick Osterhage,Patrick Osterhage,23,1.86,Göttingen,2.0,2.0,6,left,VfL Bochum,2026-06-30,2021-07-01,H.S.P. ...,Nike,Germany,,Central Midfield,1.59,40.9,1.0,False
+Pierre Kunde,Pierre Kunde Malong,27,1.8,Limbé,2.0,10.0,28,right,VfL Bochum,2023-06-30,2023-01-06,IS SPORTS AGENCY ...,Sin dato,Cameroon,,Central Midfield,0.07,4.9,0.2,True
+Kevin Stöger,Kevin Stöger,29,1.75,Steyr,2.5,6.0,7,left,VfL Bochum,2024-06-30,2022-07-01,Relatives,Sin dato,Austria,,Attacking Midfield,0.59,17.0,0.417,True
+Philipp Förster,Philipp Förster,28,1.88,Bretten,2.5,3.5,10,left,VfL Bochum,2024-06-30,2022-07-01,ROOF,Sin dato,Germany,,Attacking Midfield,0.59,17.0,0.714,False
+Gerrit Holtmann,Gerrit Holtmann,28,1.85,Bremen,3.5,4.5,17,left,VfL Bochum,2025-06-30,2020-08-24,Relatives,Sin dato,Philippines,Germany,Left Winger,2.44,28.9,0.778,False
+Christopher Antwi-Adjei,Christopher Antwi-Adjei,29,1.74,Hagen,1.8,2.0,22,right,VfL Bochum,2024-06-30,2021-07-01,Kay Sports ...,Sin dato,Ghana,Germany,Left Winger,1.59,17.0,0.9,False
+Takuma Asano,浅野 拓磨,28,1.73,"Komono, Mie",4.0,4.0,11,right,VfL Bochum,2024-06-30,2021-07-01,JEB ENTERTAINMENT ...,adidas,Japan,,Right Winger,1.59,17.0,1.0,True
+Philipp Hofmann,Philipp Hofmann,30,1.95,Arnsberg,2.5,2.5,33,left,VfL Bochum,2024-06-30,2022-07-01,ROOF,Sin dato,Germany,,Centre-Forward,0.59,17.0,1.0,False
+Simon Zoller,Simon Martin Zoller,31,1.79,Friedrichshafen,1.1,3.0,9,right,VfL Bochum,2024-06-30,2019-01-01,GoalSky,Puma,Germany,,Centre-Forward,4.08,17.0,0.367,False
+Silvère Ganvoula,Silvère Ganvoula M'boussy,26,1.91,Brazzaville,0.75,2.5,35,right,VfL Bochum,2023-06-30,2019-07-05,BY Sport Consulting,Puma,Congo,,Centre-Forward,3.58,4.9,0.3,True
+Moritz Broschinski,Moritz Broschinski,22,1.9,Finsterwalde,0.5,0.5,29,right,VfL Bochum,2026-06-30,2023-01-22,Teamgeist ...,Sin dato,Germany,,Centre-Forward,0.02,40.9,1.0,False
